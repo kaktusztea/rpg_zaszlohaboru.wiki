@@ -3,7 +3,7 @@ RPG kalandfolyam a MAGUS világán.
 
 Rendszer: [km100](https://github.com/kaktusztea/km100/wiki)
 
-## Helyszín, körülmények
+## Helyszín, környék, körülmények
 Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború végének legnagyobb csatája közelg. A dwoon-erv haderő közelít a Daibol hegységen keresztül a Vinali tóhoz, felderítő csapataik elszórtan portyáznak a főerők előtt. A Toroni főerőkkel való végső, hatalmas ütközet már csak napok kérdése...
 
 Segítségként: [Összefoglaló a XIV. Zászlóháborúról](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/A.14.zaszlohaboru.tortenete.pdf).
