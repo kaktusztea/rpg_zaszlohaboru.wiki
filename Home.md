@@ -25,6 +25,11 @@ A kaland kezdetén Wev Dyzyg, Attila rablólovagja az alábbi 3 klánt ismeri fe
 * Wev Dyzyg, a rablólovag
 * Karn, a szökött rabszolga udvari ork
 
+## NJK
+* Aves Peregrinus: Marci karaktere volt, de 2014.07.06-án átváltozott NJK állapotba, miután Marci megjelenése erősen random volt... Iszákos Arel pap, aki nem méltó Arel kegyére, így elvesztette szakrális hatalmát, ettől teljesen összeomlott, lelki ronccsá vált. Fájdalmát itallal próbálja elnyomni, amit nem is bír túl jól.
+* Halász, a "Begyűjtők" zsoldoscsapat vezetője. Kopasz, kerek fejű, tenyeres-talpas, de nem alacsony (180 cm) ember. Választékosan öltözködik, a legnagyobb dzsindzsában is igyekszik kultúráltan kinézni (de nem piperkőc). Mellvértet visel, amiben meglepően simán mozog.
+* Dühös, "A Halász" első embere. Fél nomád, fél tiadlani képzett harcos, a szökevények utáni hajsza mestere. Stílusa barbár erőt, vadságot és gördülékenységet egyesít. Arcán egy nagy, ronda forradás fut végig, hosszú, csapzott, fekete haja van, 2 hajlított szablya-szerűséggel harcol.
+
 ##  Alapszituáció
 XIV. Zászlóháború, 3695, Vinali csata előtt.
 Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként ájultra verte a szakaszvezetőt. A félholt parancsnokot a felderítésről visszatérő Wev0 halottnak nyilvánította - előmenetele okán, ugyanis Wev0 volt a vezetői poszt várományosa. A szakaszvezető viszont túlélte és Wev0-t letartóztatták - a felettesét megtámadó udvari orkkal együtt.
