@@ -20,3 +20,13 @@ A kaland kezdetén Wev Dyzyg, Attila rablólovagja az alábbi 3 klánt ismeri fe
 * Mantikor klán: Toroni szakadárok alapították, azóta egy "kissé" sötétebb befolyás terjedt ki rájuk. 
        Lásd bővebben a saját szócikkét!  
 * Csendes-út klán (valami szerzetesfélék állítólag)
+
+# Karakterek
+* Wev Dyzyg, a rablólovag
+* Karn, a szökött rabszolga udvari ork
+
+#  Alapszituáció
+xx
+
+# A kaland eddigi története
+zz
