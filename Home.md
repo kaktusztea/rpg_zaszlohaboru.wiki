@@ -26,7 +26,12 @@ A kaland kezdetén Wev Dyzyg, Attila rablólovagja az alábbi 3 klánt ismeri fe
 * Karn, a szökött rabszolga udvari ork
 
 #  Alapszituáció
-xx
+XIV. Zászlóháború, 3695, Vinali csata előtt.
+Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként ájultra verte a szakaszvezetőt. A félholt parancsnokot a felderítésről visszatérő Wev0 halottnak nyilvánította - előmenetele okán, ugyanis Wev0 volt a vezetői poszt várományosa. A szakaszvezető viszont túlélte és Wev0-t letartóztatták - a felettesét megtámadó udvari orkkal együtt.
+
+Karnt és Wev0-et is az északi erők táborában levő ideiglenes föld-börtönbe zárták. Wev0-t előzetesen kihallgatta a parancsnok, Karnt annyira nem veszik emberszámba.
+Éjfélkor tervezik kivégezni őket, de szökést szerveznek ketten. Felbosszantják az egyik katonát, aki részegen üvöltve ütlegeli zárkájuk ajtaján, véletlenül megrongálva annak lakatját...
+A 10m x 10m alapterületű és 2m mély, szabad tetejű föld börtön mind a négy sarkán őrök posztolnak. 2 nyílpuskás, 2 kardos.
 
 # A kaland eddigi története
 zz
