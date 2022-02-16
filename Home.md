@@ -9,7 +9,7 @@ Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború v�
 Segítségként: [Összefoglaló a XIV. Zászlóháborúról](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/A.14.zaszlohaboru.tortenete.pdf).
 
 A Daibol hegység nyugati fertája független klánok rejteke - általában a korábbi zászlóháborúk során dezertált katonák, nemesek különös összeverődéséből jöttek létre. Átmenetet képeznek a vadorzók és a rablólovagok között. 
-Klánokba tömörültek, még kisebb, rejtett várakat is felhúztak maguknak. Aztán persze egymást kezdték ölni - különben mivel ütnék el az időt. A csatározás az idők során kölcsönös, megbízható és kiszámítható gyűlöletbe váltott a különféle sérelmek hatására. Nagyobb vérfürdő ritka márcsak az emberhiány miatt is, az arra kóborgó dezertőröket inkább magukhoz édesgetik, mint bántanák.
+Klánokba tömörültek, még kisebb, rejtett várakat is felhúztak maguknak. Aztán persze egymást kezdték ölni - különben mivel ütnék el az időt. A csatározás az idők során kölcsönös, megbízható és kiszámítható gyűlöletbe váltott a különféle sérelmek hatására. Nagyobb vérfürdő ritka - márcsak az emberhiány miatt is -, az arra kóborgó dezertőröket inkább magukhoz édesgetik, mint bántanák.
 
 ### Amlois városa
 A Daibol hegység belsejének legnagyobb civilizált központja Amlois városa (kb 5000 fő lakja), amit egyik klán sem bánt, hisz a kereskedelem 99%-a itt zajlik, a lopott, zsákmányolt értékek itt cserélnek gazdát.
@@ -32,7 +32,7 @@ A kaland kezdetén Wev Dyzyg, Attila rablólovagja az alábbi 3 klánt ismeri fe
 
 ##  Alapszituáció
 XIV. Zászlóháború, 3695, Vinali csata előtt.
-Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként ájultra verte a szakaszvezetőt. A félholt parancsnokot a felderítésről visszatérő Wev0 halottnak nyilvánította - előmenetele okán, ugyanis Wev0 volt a vezetői poszt várományosa. A szakaszvezető viszont túlélte és Wev0-t letartóztatták - a felettesét megtámadó udvari orkkal együtt.
+Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevetésen szóváltásba keveredett az inkompetens szakaszvezetővel, akit ájultra vert. A félholt felettest az al-szakaszvezető, Wev0 halottnak nyilvánította, aminek előmeneteli okai voltak, ugyanis Wev0 volt a vezetői poszt várományosa. A szakaszvezető viszont túlélte, ez kiderült és Wev0-t letartóztatták - az addira már őrizetben levő felettesét megtámadó udvari orkkal együtt.
 
 Karnt és Wev0-et is az északi erők táborában levő ideiglenes föld-börtönbe zárták. Wev0-t előzetesen kihallgatta a parancsnok, Karnt annyira nem veszik emberszámba.
 Éjfélkor tervezik kivégezni őket, de szökést szerveznek ketten. Felbosszantják az egyik katonát, aki részegen üvöltve ütlegeli zárkájuk ajtaján, véletlenül megrongálva annak lakatját...
