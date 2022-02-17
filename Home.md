@@ -32,10 +32,9 @@ A kaland kezdetén Wev Dyzyg, Attila rablólovagja az alábbi 3 klánt ismeri fe
 
 ##  Alapszituáció
 XIV. Zászlóháború, 3695, Vinali csata előtt.
-Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevetésen szóváltásba keveredett az inkompetens szakaszvezetővel, akit ájultra vert. A félholt felettest az al-szakaszvezető, Wev0 halottnak nyilvánította, aminek előmeneteli okai voltak, ugyanis Wev0 volt a vezetői poszt várományosa. A szakaszvezető viszont túlélte, ez kiderült és Wev0-t letartóztatták - az addira már őrizetben levő felettesét megtámadó udvari orkkal együtt.
+Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevetésen szóváltásba keveredett az inkompetens szakaszvezetővel, akit ájultra vert. A félholt felettest az al-szakaszvezető, Wev0 halottnak nyilvánította, aminek előmeneteli okai voltak, ugyanis Wev0 volt a vezetői poszt várományosa. A szakaszvezető viszont túlélte, ez kiderült és Wev0-t letartóztatták, majd az addira már őrizetben levő udvari orkkal együtt az északi erők táborában levő ideiglenes föld-börtönbe zárták. Wev0-t előzetesen kihallgatta a parancsnok, Karnt annyira nem veszik emberszámba, így őt csak simán bedobták a dutyi gödörébe.
 
-Karnt és Wev0-et is az északi erők táborában levő ideiglenes föld-börtönbe zárták. Wev0-t előzetesen kihallgatta a parancsnok, Karnt annyira nem veszik emberszámba.
-Éjfélkor tervezik kivégezni őket, de szökést szerveznek ketten. Felbosszantják az egyik katonát, aki részegen üvöltve ütlegeli zárkájuk ajtaján, véletlenül megrongálva annak lakatját...
-A 10m x 10m alapterületű és 2m mély, szabad tetejű föld börtön mind a négy sarkán őrök posztolnak. 2 nyílpuskás, 2 kardos.
+Éjfélkor tervezték kivégezni őket, de gyors szövetségkötést követően szökést szervezésébe kezdtek. Felbosszantották az egyik katonát, aki részegen üvöltve ütlegelni kezdte zárkájuk ajtaját, véletlenül megrongálva annak lakatját...
+A 20m x 20m alapterületű és 2m mély, szabad tetejű föld börtön mind a négy sarkán őrök posztolnak: 2 nyílpuskás, 2 kardos.
 
 ## [A kaland eddigi eseményei](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek)
