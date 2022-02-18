@@ -21,7 +21,7 @@ Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború v�
 [[Terkepek/Eszaki.Ynev.domborzat.Szovetseg.Toron.hatar.marked.jpg]]
 </details>
 
-→ Térképek: összes Ynevről: [link](https://github.com/kaktusztea/rpg_zaszlohaboru/tree/master/Terkepek){:target="_blank"}
+→ Térképek: összes Ynevről: [link](https://github.com/kaktusztea/rpg_zaszlohaboru/tree/master/Terkepek)
 
 A Daibol hegység nyugati fertája független klánok rejteke - általában a korábbi zászlóháborúk során dezertált katonák, nemesek különös összeverődéséből jöttek létre. Átmenetet képeznek a vadorzók és a rablólovagok között. 
 Klánokba tömörültek, még kisebb, rejtett várakat is felhúztak maguknak. Aztán persze egymást kezdték ölni - különben mivel ütnék el az időt. A csatározás az idők során kölcsönös, megbízható és kiszámítható gyűlöletbe váltott a különféle sérelmek hatására. Nagyobb vérfürdő ritka - márcsak az emberhiány miatt is -, az arra kóborgó dezertőröket inkább magukhoz édesgetik, mint bántanák.
