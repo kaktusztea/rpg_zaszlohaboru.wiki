@@ -24,7 +24,7 @@ Egy gazda és három lánya él itt + 3 kutya. (bővebben)
 * Auria, Horhe legfiatalabb lánya (16 éves)
 * Lovak, csirkék, stb.
 
-# Harc a farmon
+## Harc a farmon
 Karn megbújik a bokrokban, a Begyűjtők ekkor érnek a farmhoz. A zsoldosok rágerjednek a nőkre, megy a szájkarate a farm kapujánál ("engedj be, gazda", stb).
 A Begyűjtők baltákkal esnek neki a kapunak, áttörnek, a két oldal kutyái egymásnak esnek.
 Avesnek nem tetszik, amit művelnek társai, szóvá is teszi a Halásznak, aki "jó főnök" szeretne lenni: "a katonáknak vannak bizonyos igényei a hosszú hajsza során, ki kell ereszteni a gőzt, blablabla". "Dühös" csak meredten nézi az egyik nőt a kerítésen keresztül.
@@ -51,4 +51,4 @@ Aves a Halásszal vitatkozik kiváló stílusban kicsit hátrébb, már majdnem 
 A Halász még kiabálva beszélget a távolodó Avesszel, kifejti, hogy az "borzalmas munkaerő" volt és "nagyot csalódott" benne.
 Aves röstelkedve kiáltgat vissza miközben egyre távolabb sodorja a folyó.
 
-→ [Folytatás: A folyó](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.09.18))
+→ [Folytatás: A folyó](./(03)-A-folyó)
