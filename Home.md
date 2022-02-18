@@ -16,12 +16,14 @@ Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború v�
 
 → Segédlet: [Összefoglaló a XIV. Zászlóháborúról](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/A.14.zaszlohaboru.tortenete.pdf).
 
+<details>
+  <summary> Térkép: Dwyll Unió és Toron határvidéke</summary>
+[[Terkepek/Eszaki.Ynev.domborzat.Szovetseg.Toron.hatar.marked.jpg]]
+</details>
+
 → Térképek: [link](https://github.com/kaktusztea/rpg_zaszlohaboru/tree/master/Terkepek)
 
-<details>
-  <summary> Dwyll Unió és Toron határvidéke</summary>
-![https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/Terkepek/Eszaki.Ynev.domborzat.Szovetseg.Toron.hatar.marked.jpg]
-</details>
+[Összes Ynev térkép](./Terkepek/)
 
 A Daibol hegység nyugati fertája független klánok rejteke - általában a korábbi zászlóháborúk során dezertált katonák, nemesek különös összeverődéséből jöttek létre. Átmenetet képeznek a vadorzók és a rablólovagok között. 
 Klánokba tömörültek, még kisebb, rejtett várakat is felhúztak maguknak. Aztán persze egymást kezdték ölni - különben mivel ütnék el az időt. A csatározás az idők során kölcsönös, megbízható és kiszámítható gyűlöletbe váltott a különféle sérelmek hatására. Nagyobb vérfürdő ritka - márcsak az emberhiány miatt is -, az arra kóborgó dezertőröket inkább magukhoz édesgetik, mint bántanák.
