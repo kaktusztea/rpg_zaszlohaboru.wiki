@@ -1,3 +1,4 @@
+**2013.10.05**
 ## Tervek
 Kash'or kérdezősködik az üldözőkről.
 
@@ -16,6 +17,7 @@ Aves Peregrinus odafut, kéri Arelt, hogy segítsen. A varázslat sikerül (de c
 
 Horhe és megmaradt 2 lánya összeroskad Shir halála kapcsán. Dyzyg lovag tőrével puhítja fel a földet és sírt ás, amibe eltemetik a lányt. Peregrinus áldást mond a sírra, ez is sikerül, pedig rég volt, mikor utoljára Arel kegyében részesítette eltévedt szolgáját. Horhe Dyzyg kérésére megnyúzza a farkasokat, 4 jó állapotú bundát sikerül szerezni a 7 farkas teteméről.
 
+## Külön utakon
 Kash'ornak megmondják, hogy "bocs, de nem vállaljuk a küldetést". A kuruzsló pár bicskanyitogató "vicces" megjegyzés között elköszön, majd furcsa halszerű lélegzéssel beveti magát a folyóba és elúszik.
 
 Karn számára sarogját készítenek, majd az egész csapat beül a csónakba és lehajóznak a "**Sziklavájó**" folyón Cygnia rendháza felé.
@@ -23,6 +25,7 @@ Egy jó napnyit csorognak, mindenki alszik, Horhe kormányoz. Kikötnek, a csón
 Letáboroznak az úton, a farkasbundákkal takaróznak, Karnt abba bugyolálják, a saroglyát úttorlaszként használják.
 Aves Peregrinus őrködik épp, mikor apró vörös pöttyök cikázását veszi észre. Felkelti Karnt, aki cickányokat ismer fel bennük.
 
+## Titkos bejárat
 Másnap haladnak tovább, késő délután hegyi zergék rohangálnak a felettük levő szirteken. Elérnek egy 20 cm széles hasadékig. Cygnia mondja, hogy fújják ki minden levegőjüket és úgy menjenek át. Így érthetetlen módon átférnek a keskeny résen mind. Rövid út után megérkeznek egy nagy sziklateraszra, ahonnan rálátni a "Sziklavájó" folyóra és környékére. A sziklaterasz másik végében egy sziklafal emelkedik, amibe a Saniferum rendház van belevájva. Az "épület" sziklafrontját végig növények lepik be, burjánzik az élet.
 
 Cygnia előremegy, jó fél órát elmarad, mire kijön és jelzi, hogy mindenki bemehet, de a fegyverek kinn maradnak. Horhe és Auria nem megy be, Auria engedélyt kap egy kecske elejtésére.
