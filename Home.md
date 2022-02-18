@@ -38,5 +38,5 @@ Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevet
 A 20m x 20m alapterületű és 2m mély, szabad tetejű föld börtön mind a négy sarkán őrök posztolnak: 2 nyílpuskás, 2 kardos.
 
 ## A kaland eddigi eseményei
-* [Események: 2013.09.04](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.09.04))
-* [Események: 2013.09.11](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.09.11))
+* [A szökés (2013.09.04)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.09.04))
+* [A farm (2013.09.11)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.09.11))
