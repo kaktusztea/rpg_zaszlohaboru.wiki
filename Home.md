@@ -4,7 +4,7 @@ RPG kalandfolyam a MAGUS világán.
 **Rendszer**: [km100](https://github.com/kaktusztea/km100/wiki)
 
 ## Játékstílus, jelleg, hangulat
-Hősies narratíva, de földhözragadt szereplők. Erős karakterizáció, személyiségjegyek, párbeszédek kijátszása nagyon fontos. Kiemelt csapatdinamika. Események kihatnak a karakterek (JK/NJK) későbbi viselkedésére.
+Hősies narratíva, de földhözragadt szereplők. Erős karakterizáció: személyiségjegyek, párbeszédek kijátszása nagyon fontos. Kiemelt csapatdinamika. Események kihatnak a karakterek (JK/NJK) későbbi viselkedésére.
 
 Nincs mészárolós god-mode, a harc veszélyes és komoly ára lehet, könnyű megsérülni, a túlerő nagyon veszélyes.
 A taktika, szituációk kreatív felmérése, kihasználása jutalmazott, a [km100](https://github.com/kaktusztea/km100/wiki) rendszer is erősen ilyen jellegű.
