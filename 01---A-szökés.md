@@ -1,3 +1,4 @@
+**2013.09.04**
 ## A föld börtönben
 
 Karn eltöri egyik bilincsét, így egy kezdetleges láncos buzogány-szerűségre tesz szert.
