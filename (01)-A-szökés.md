@@ -1,4 +1,4 @@
-**2013.09.04**
+<sub>2013.09.04</sub>
 ## A föld börtönben
 
 Karn eltöri egyik bilincsét, így egy kezdetleges láncos buzogány-szerűségre tesz szert.
