@@ -1,19 +1,21 @@
+# Összefoglaló
 ## Helyek, nevek
-Közeli város: **[Amlois](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki#amlois-v%C3%A1rosa)** ("Ámloá")
-Mantikor erőd neve: Mantikorum
-Kyel paplovag: Cetus (Cetus: cethal csillagkép)
-Saniferum rendház: Cygnia itt tanult, 2 napnyira van a farmtól.
+* Közeli város: **[Amlois](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki#amlois-v%C3%A1rosa)** ("Ámloá")
+* Mantikor erőd neve: Mantikorum
+* Kyel paplovag: Cetus (Cetus: cethal csillagkép)
+* Saniferum rendház: Cygnia itt tanult, 2 napnyira van a farmtól.
 
 ## Körülmények
 * A távolban hatalmas füstoszlopok nyúlnak az ég felé
 * Kavarog a manaháló: varázslatok 50% eséllyel besülnek
 * Cetus lovag portyázik a környéken
 
-## Történtek
+## Készülődés a farmon
 A "Begyűjtők" zsoldoscsapat szedelőzködik, a harc másnapján feltankolnak a farm helyi készleteiből és elindulnának a "Sziklavájó" folyó mentén. A kutyák nélkül a Halász szimpatikus mágiájára kell majd hagyatkozniuk (a 3 kutyát elintézték Horhe nagytestű kutyái, őket pedig levágta Dühös a harc végén). Viszont ekkor...
 
-## INTERMEZZO
-Attila és Dávid személyesítik meg Kash'or-t és a Halászt.
+# Események
+## Intermezzo
+Attila és Dávid személyesítik meg Kash'ort és a Halászt.
 Kash'or úgy érzi leeshet neki egy komolyabb összeg, ha csatlakozik a Halászhoz és csapatához, a Begyűjtőkhöz. Bugyborékolva kiemelkedik a vízből az udvarház (farm) partján, ahol épp a Halász nézelődik, míg a többiek készülődnek a hajsza folytatására.
 Kash'or elkezd alkudozni, információt kínál a szökevény orkról és társairól. A Halász végtelenül udvarias módon szivatja és próbál minél többet kihúzni belőle. Kash'or 50 aranyat nyög be (a teljes vérdíj 500). Befut Dühös, akit a Halász "kollégájaként" mutat be. Kash'or jelentősen csökkenti az igényelt összeget :)
 
