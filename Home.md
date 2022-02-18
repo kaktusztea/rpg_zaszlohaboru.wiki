@@ -14,7 +14,14 @@ Extrém veszélyes lőfegyverek, hatékony vértek, védett terület % számít,
 ## Helyszín, környék, körülmények
 Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború végének legnagyobb csatája közelg. A&nbsp;dwoon&#8209;erv haderő közelít a Daibol hegységen keresztül a Vinali tóhoz, felderítő csapataik elszórtan portyáznak a főerők előtt. A Toroni főerőkkel való végső, hatalmas ütközet már csak napok kérdése...
 
-Segítségként: [Összefoglaló a XIV. Zászlóháborúról](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/A.14.zaszlohaboru.tortenete.pdf).
+→ Segédlet: [Összefoglaló a XIV. Zászlóháborúról](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/A.14.zaszlohaboru.tortenete.pdf).
+
+→ Térképek: [link](https://github.com/kaktusztea/rpg_zaszlohaboru/tree/master/Terkepek)
+
+<details>
+  <summary> Dwyll Unió és Toron határvidéke</summary>
+![https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/Terkepek/Eszaki.Ynev.domborzat.Szovetseg.Toron.hatar.marked.jpg]
+</details>
 
 A Daibol hegység nyugati fertája független klánok rejteke - általában a korábbi zászlóháborúk során dezertált katonák, nemesek különös összeverődéséből jöttek létre. Átmenetet képeznek a vadorzók és a rablólovagok között. 
 Klánokba tömörültek, még kisebb, rejtett várakat is felhúztak maguknak. Aztán persze egymást kezdték ölni - különben mivel ütnék el az időt. A csatározás az idők során kölcsönös, megbízható és kiszámítható gyűlöletbe váltott a különféle sérelmek hatására. Nagyobb vérfürdő ritka - márcsak az emberhiány miatt is -, az arra kóborgó dezertőröket inkább magukhoz édesgetik, mint bántanák.
