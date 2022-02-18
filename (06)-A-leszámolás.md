@@ -29,7 +29,7 @@ Megy a vádaskodás, Karn nem érti, miért csesztette őt a nő, erre Cygnia el
 Mivel Cetus kereket oldott és Karn is lenyugodott, az ork elkezdi összeszedni a két élőholtat, hogy rátegye a tűzre őket. Olajat öntenek a tűzre (ez volt náluk, még hoztak a Saniferumból). A testek cipelése óriási erőfeszítésbe kerül, mivel Karn erősen sérült. Cygnia odalép hozzá és...
 
 <details>
-  <summary>Katt ide: [Ezt CSAK Karn olvashatja el!]</summary>
+  <summary> Katt ide: ⛔Ezt CSAK Karn olvashatja el!⛔</summary>
 Cygnia kihasználja az alkalmat és megérinti, majd arcon csókolja Karnt, aki úgy érzi, hogy minden dühe elszállt a nő iránt, Cygnia kedvesen mosolyog rá.
 
 Igen, Cygnia levarázsolta Karnt. Ameddig nem destruálja valaki a csókmágia hatását, addig az ork képtelen lesz ártani Cygniának. Buta dolognak tartaná, és "különben is, olyan kedves nő" - ilyesmi gondolatok járnának a fejében.
