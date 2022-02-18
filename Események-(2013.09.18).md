@@ -4,7 +4,7 @@ Wev Dyzyg (1.0), Attila dwoon rablólovagja legutóbbi megbízását [Amlois](ht
 A messzi távolban az utóbbi hetekben hatalmas tüzek füstje volt látható, a levegő kesernyés ízt kapott - a háború jóval közelebb ért, mint ahogy azt a zsoldos lovag szerette volna.
 
 ## Történtek
-### A farmon az rabszolgavadászok
+### Rabszolgavadászok a farmon
 A Halász bemegy a farmra, nem találja a gazdát és lányait, akik közben a csónakban halkan lecsorognak a folyón.
 A "Begyűjtők" maradéka eltemeti 2 halott katonáját. "Mára ennyi, a továbbiakban szabadfoglalkozás!" - mondja a Halász.
 Beviszik a lovaikat, benéznek mindenhova a lányok után, majd megkeresik az élelmet és relaxálnak.
