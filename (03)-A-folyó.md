@@ -1,5 +1,3 @@
-**2013.09.18**
-
 # Felvezetés
 Wev Dyzyg (1.0), Attila dwoon rablólovagja legutóbbi megbízását [Amlois](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki#amlois-v%C3%A1rosa) ("Ámloá") városában kapta, a Vérköpő klán vajákosát, **Kash'or**-t kellett bejuttatnia egy hegyvidéki barlangba, amit csak páran őriztek a Mantikor klán tagjai közül és amiben egy barlangi tó rejtőzött. Bejutni sikerült, Wev 2 mantikor harcost levágott, aztán a vajákos valamit gajdolt a víz mellett. Pár perc múlva megjött a (jelentős) mantikor erősítés, Wev pedig lelépett, jó eséllyel nem látták meg. Ez pont egy nappal Karn szökése előtt történt.
 
@@ -59,5 +57,7 @@ Karn és Aves is érdeklődik a küldetés iránt, Kash'or végül rááll, hogy
 
 Dyzyg és a többiek annyira nem örülnek, mert a lány nem tud harcolni, stb.
 - "Tudok bánni a nyílpuskával" - így a lány. Igen ám, de az egyetlen nyílpuska Auriánál van.
+
+(2013.09.18)
 
 → [Folytatás: A rendház](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.10.05))
