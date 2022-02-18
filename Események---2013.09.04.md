@@ -1,4 +1,3 @@
-## 2013.09.04
 Karn eltöri egyik bilincsét, így egy kezdetleges láncos buzogány-szerűségre tesz szert.
 Aves Peregrinus, a részeg Arel pap szerencsétlenségére pont arra tántorog, így rögtön ráparancsolnak, hogy kivégzés előtt gyóntassa meg a két foglyot.
 Aves lemegy a zárkához, de mikor nyílik az ajtó, Karn vadállatként kitör és a láncos bilinccsel betöri a kísérő őr fejét, majd felrohan a lépcsőn.
