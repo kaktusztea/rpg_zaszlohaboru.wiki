@@ -46,9 +46,9 @@ Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevet
 A 20m x 20m alapterületű és 2m mély, szabad tetejű föld börtön mind a négy sarkán őrök posztolnak: 2 nyílpuskás, 2 kardos.
 
 ## A kaland eddigi eseményei
-* [A szökés (2013.09.04)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.09.04))
-* [A farm (2013.09.11)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.09.11))
-* [A folyó (2013.09.18)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.09.18))
-* [A rendház (2013.10.05)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.10.05))
-* [Cetus lovag (2014.07.06)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2014.07.06))
-* [A leszámolás (2014.07.13)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2014.07.13))
+* [A szökés (2013.09.04)](./(01)-A-sz%C3%B6k%C3%A9s)
+* [A farm (2013.09.11)](./(02)-A-Farm)
+* [A folyó (2013.09.18)](./(03)-A-foly%C3%B3)
+* [A rendház (2013.10.05)](./(04)-A-rendh%C3%A1z)
+* [Cetus lovag (2014.07.06)](./(05)-Cetus-lovag-és-a-mantikorok)
+* [A leszámolás (2014.07.13)](./(06)-A-lesz%C3%A1mol%C3%A1s)
