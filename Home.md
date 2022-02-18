@@ -21,6 +21,11 @@ Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború v�
 [[Terkepek/Eszaki.Ynev.domborzat.Szovetseg.Toron.hatar.marked.jpg]]
 </details>
 
+<details>
+  <summary> Térkép: Ynev teljes politikai</summary>
+[[Terkepek/Ynev.politikai_I.jpg]]
+</details>
+
 → [Összes térkép Ynevről](https://github.com/kaktusztea/rpg_zaszlohaboru/tree/master/Terkepek)
 
 A Daibol hegység nyugati fertája független klánok rejteke - általában a korábbi zászlóháborúk során dezertált katonák, nemesek különös összeverődéséből jöttek létre. Átmenetet képeznek a vadorzók és a rablólovagok között. 
