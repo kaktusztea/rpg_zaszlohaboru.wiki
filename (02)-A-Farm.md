@@ -1,5 +1,3 @@
-**2013.09.11**
-
 ## A táborban
 A Dwoon-erv táborban tombol az altábornok (Lord Gustav, a fővárosból, Davalonból).
 Aves Peregrinus pár udvarias rúgásra ébred, az altábornok őt is az üldöző csapathoz osztja be:
@@ -50,5 +48,7 @@ Aves a Halásszal vitatkozik kiváló stílusban kicsit hátrébb, már majdnem 
 
 A Halász még kiabálva beszélget a távolodó Avesszel, kifejti, hogy az "borzalmas munkaerő" volt és "nagyot csalódott" benne.
 Aves röstelkedve kiáltgat vissza miközben egyre távolabb sodorja a folyó.
+
+(2013.09.11)
 
 → [Folytatás: A folyó](./(03)-A-folyó)
