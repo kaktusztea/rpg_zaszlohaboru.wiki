@@ -9,7 +9,7 @@ Hősies narratíva, de földhözragadt szereplők. Erős karakterizáció: szem�
 Nincs mészárolós god-mode, a harc veszélyes és komoly ára lehet, könnyű megsérülni, a túlerő nagyon veszélyes.
 A taktika, szituációk kreatív felmérése, kihasználása jutalmazott, a [km100](https://github.com/kaktusztea/km100/wiki) rendszer is erősen ilyen jellegű.
 
-Extrém veszélyes lőfegyverek, hatékony vértek, találati helyek számítanak, fegyver-vérttípus viszony számít. Szituációfüggő mágia, nem automatikus/azonos hatásokkal, ami nem "alternatív fizika".
+Extrém veszélyes lőfegyverek, hatékony vértek, találati helyek számítanak, fegyver-vérttípus viszony számít. Szituációfüggő mágia, nem automatikus/azonos hatásokkal, nem egy "alternatív fizika".
 
 ## Helyszín, környék, körülmények
 Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború végének legnagyobb csatája közelg. A&nbsp;dwoon&#8209;erv haderő közelít a Daibol hegységen keresztül a Vinali tóhoz, felderítő csapataik elszórtan portyáznak a főerők előtt. A Toroni főerőkkel való végső, hatalmas ütközet már csak napok kérdése...
