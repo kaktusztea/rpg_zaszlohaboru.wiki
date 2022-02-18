@@ -51,3 +51,7 @@ Cygnia közben újra elvéti a nyílpuskás ellenfelet, szerencsére őt sem tal
 Apur egyik kezét lecsapták, feketés váladék folyik a csonkból, szörnyű a bűz.
 
 Cygnia végre összeszedi magát és fejbelövi a másik nyílpuskást. Vége a harcnak, Cetus lovag erősen liheg, "emberei" védelmezően körbeveszik és kivont kardjukat a parti tagjai felé tartják.
+
+(2014.07.06)
+
+→ 
