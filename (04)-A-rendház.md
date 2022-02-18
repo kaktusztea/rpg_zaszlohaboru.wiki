@@ -1,4 +1,3 @@
-**2013.10.05**
 ## Tervek
 Kash'or kérdezősködik az üldözőkről.
 
@@ -46,3 +45,7 @@ Karn egy ősöreg fa odvában/bölcsőjében ébred, sebei eltűntek, a fájdalo
 A társak összegyűlnek, a rendház vezetőjét kérdik, hogy hálálhatnák meg. Azt a választ kapják, hogy van egy megszállott lovag a környéken, aki egy látó smaragdot keres. Amloisban járt legutóbb, ahol valaki azt mondta neki, hogy a Saniferum őrzi ezt a mágikus tárgyat.
 
 A Saniferum kémei szóltak a rendháznak, hogy mire számítsanak. A csapatot arra kéri, térítsék el a lovagot a rendház irányából.
+
+(2013.10.05)
+
+→ [Folytatás: ](./(05)-Cetus-lovag-és-a-mantikorok)
