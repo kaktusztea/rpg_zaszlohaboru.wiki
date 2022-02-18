@@ -54,4 +54,4 @@ Cygnia végre összeszedi magát és fejbelövi a másik nyílpuskást. Vége a 
 
 (2014.07.06)
 
-→ 
+→ [Folytatás: A leszámolás](./(06)-A-leszámolás)
