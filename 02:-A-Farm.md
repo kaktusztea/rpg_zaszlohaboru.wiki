@@ -1,5 +1,6 @@
-## A Farm
+**2013.09.11**
 
+## A táborban
 A Dwoon-erv táborban tombol az altábornok (Lord Gustav, a fővárosból, Davalonból).
 Aves Peregrinus pár udvarias rúgásra ébred, az altábornok őt is az üldöző csapathoz osztja be:
 Dorn után a híres Halászt és csapatát, a "Begyüjtők" nevű zsoldos kompániát küldik, akik fő profilja a dezertőröket hajtása és minden áron való befogása. A csapat papja minősíthetetlen állapotban van, ezért osztották be hozzájuk Avest is.
@@ -10,10 +11,11 @@ Dorn után a híres Halászt és csapatát, a "Begyüjtők" nevű zsoldos kompá
 * 4 zsoldos
 * a vérdíj 500 arany az orkért élve, 200 halva
  
-
+## Üldözött ork
 Karn menekül, farkasok üldözik, egy fán tölti az éjszakát. 
 Az üldöző csapat 3 kutyával halad utána, a másnapos Aves Peregrinusszal kedélyesen társalog a "Halász".
 
+## A farm lakói
 Egy héttel később Karn a sziklafallal határolt folyóban gázolva menekül, mikor elér egy kisebb völgybe, ahol egy farmot talál.
 Egy gazda és három lánya él itt + 3 kutya. (bővebben)
 * Horhe, a gazda
@@ -22,6 +24,7 @@ Egy gazda és három lánya él itt + 3 kutya. (bővebben)
 * Auria, Horhe legfiatalabb lánya (16 éves)
 * Lovak, csirkék, stb.
 
+# Harc a farmon
 Karn megbújik a bokrokban, a Begyűjtők ekkor érnek a farmhoz. A zsoldosok rágerjednek a nőkre, megy a szájkarate a farm kapujánál ("engedj be, gazda", stb).
 A Begyűjtők baltákkal esnek neki a kapunak, áttörnek, a két oldal kutyái egymásnak esnek.
 Avesnek nem tetszik, amit művelnek társai, szóvá is teszi a Halásznak, aki "jó főnök" szeretne lenni: "a katonáknak vannak bizonyos igényei a hosszú hajsza során, ki kell ereszteni a gőzt, blablabla". "Dühös" csak meredten nézi az egyik nőt a kerítésen keresztül.
