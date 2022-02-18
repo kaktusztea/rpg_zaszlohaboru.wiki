@@ -2,12 +2,12 @@
 ## Helyek, nevek
 * Közeli város: **[Amlois](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki#amlois-v%C3%A1rosa)** ("Ámloá")
 * Mantikor erőd neve: Mantikorum
-* Kyel paplovag: Cetus (Cetus: cethal csillagkép)
+* Kyel paplovag: Cetus
 * Saniferum rendház: Cygnia itt tanult, 2 napnyira van a farmtól.
 
 ## Körülmények
 * A távolban hatalmas füstoszlopok nyúlnak az ég felé
-* Kavarog a manaháló: varázslatok 50% eséllyel besülnek
+* Kavarog a manaháló: varázslatok 50% eséllyel besülnek    #KM
 * Cetus lovag portyázik a környéken
 
 ## Készülődés a farmon
