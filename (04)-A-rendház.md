@@ -48,4 +48,4 @@ A Saniferum kémei szóltak a rendháznak, hogy mire számítsanak. A csapatot a
 
 (2013.10.05)
 
-→ [Folytatás: ](./(05)-Cetus-lovag-és-a-mantikorok)
+→ [Folytatás: Cetus lovag és a mantikorok](./(05)-Cetus-lovag-és-a-mantikorok)
