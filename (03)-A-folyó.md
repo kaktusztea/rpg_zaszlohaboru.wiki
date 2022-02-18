@@ -60,4 +60,4 @@ Dyzyg és a többiek annyira nem örülnek, mert a lány nem tud harcolni, stb.
 
 (2013.09.18)
 
-→ [Folytatás: A rendház](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.10.05))
+→ [Folytatás: A rendház](./(04)-A-rendh%C3%A1z)
