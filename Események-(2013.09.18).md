@@ -1,4 +1,4 @@
-## Felvezetés (nem in-game)
+## Felvezetés
 Wev Dyzyg (1.0), Attila dwoon rablólovagja legutóbbi megbízását [Amlois](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki#amlois-v%C3%A1rosa) ("Ámloá") városában kapta, a Vérköpő klán vajákosát, **Kash'or**-t kellett bejuttatnia egy hegyvidéki barlangba, amit csak páran őriztek a Mantikor klán tagjai közül és amiben egy barlangi tó rejtőzött. Bejutni sikerült, Wev 2 mantikor harcost levágott, aztán a vajákos valamit gajdolt a víz mellett. Pár perc múlva megjött a (jelentős) mantikor erősítés, Wev pedig lelépett, jó eséllyel nem látták meg. Ez pont egy nappal Karn szökése előtt történt.
 
 A messzi távolban az utóbbi hetekben hatalmas tüzek füstje volt látható, a levegő kesernyés ízt kapott - a háború jóval közelebb ért, mint ahogy azt a zsoldos lovag szerette volna.
