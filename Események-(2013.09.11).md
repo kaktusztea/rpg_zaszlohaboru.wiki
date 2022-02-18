@@ -1,3 +1,5 @@
+## A Farm
+
 A Dwoon-erv táborban tombol az altábornok (Lord Gustav, a fővárosból, Davalonból).
 Aves Peregrinus pár udvarias rúgásra ébred, az altábornok őt is az üldöző csapathoz osztja be:
 Dorn után a híres Halászt és csapatát, a "Begyüjtők" nevű zsoldos kompániát küldik, akik fő profilja a dezertőröket hajtása és minden áron való befogása. A csapat papja minősíthetetlen állapotban van, ezért osztották be hozzájuk Avest is.
@@ -45,3 +47,5 @@ Aves a Halásszal vitatkozik kiváló stílusban kicsit hátrébb, már majdnem 
 
 A Halász még kiabálva beszélget a távolodó Avesszel, kifejti, hogy az "borzalmas munkaerő" volt és "nagyot csalódott" benne.
 Aves röstelkedve kiáltgat vissza miközben egyre távolabb sodorja a folyó.
+
+→ [Folytatás: A folyó](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.09.18))
