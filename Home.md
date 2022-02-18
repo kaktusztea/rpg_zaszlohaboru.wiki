@@ -30,7 +30,7 @@ A kaland kezdetén Wev Dyzyg, Attila rablólovagja az alábbi 3 klánt ismeri fe
 * Csendes-út klán (valami szerzetesfélék állítólag)
 
 ## Karakterek
-* Wev Dyzyg, a rablólovag
+* Wev Dyzyg, a dwoon rablólovag
 * Karn, a szökött rabszolga udvari ork
 
 ## NJK
