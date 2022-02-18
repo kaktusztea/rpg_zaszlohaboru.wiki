@@ -1,4 +1,4 @@
-DRAFT!!!!!!!!
+## Tisztátalan paplovag
 
 Vége a harcnak a Mantikor katonák ellen, Cetus lovag erősen liheg, két embere (?) védelmezően körbeveszi és kivont kardjukat a parti tagjai felé tartják. Cetus felveszi egyik "embere", Apur levágott karját és Kyel-hez imádkozva visszailleszti azt annak testére. Közben Karn szájában megkeseredik a nyál és Cygnia is érzi, hogy itt valami sötét, szentségtelen mágia munkál.
 
@@ -13,8 +13,9 @@ Dyzyg beáll védekező harcba és manőverekkel próbálkozik. Végül sikerül
 
 Dyzyg-et megvédi páncélja, 2 db 1 ÉP nagyságú sebet kap csak be összesen, a pajzsát rojtosra ütötte ellenfele (jelentős VÉ csökk hatása). Végül Karn csapja ki Apur kezéből a kardot, Dyzyg lovag pedig fejtől derékig (fentről lefele) széthasítja. Fekete gyennyes lé fröcsköl szét a holttestből. A két győztes a zsákban levő valamit is gyorsan agyonveri - anélkül, hogy kinyitnák a zsákot. Borzalmas hangok szűrődnek ki belőle.
 
-Dyzyg menne Cetus lovagot átkutatni,az felpattan, egy valószínűtlen ugrással elrúgja magát a földtől és elrohan. Karn tőrt vág utána, de elvéti. Cygnia és Karn megvitatja, hogy szerintük ezek valójában élőholtak, de hogy milyenek, azt nem tudni. Viszont a legjobb lesz elégetni őket..
+Dyzyg menne Cetus lovagot átkutatni, az felpattan, egy valószínűtlen ugrással elrúgja magát a földtől és elrohan. Karn tőrt vág utána, de elvéti. Cygnia és Karn megvitatja, hogy szerintük ezek valójában élőholtak, de hogy milyenek, azt nem tudni. Viszont a legjobb lesz elégetni őket..
 
+## Nem értem, mi baja a nőknek...
 Karn sebei az előző harcból még mindig véreznek (további -1; -1 ÉP levonás), pedzegetik, hogy vissza kéne menni a Saniferumba gyógyulni. Cygnia menne ápolni Karnt, viccesen korholja, hogy ha nem nyugszik és folyton mozog, akkor így sosem fognak behegedni sebei. Karn nem érti és ingerülten lekever neki egyet - ahogy az ork nőknek is szoktak.
 Cygnia elterül, aztán nagy nehezen összeszedi magát, bőgve elmegy a nyílpuskáért, majd visszajön komor arccal és törökülésben leül Karn-nal szemben.
 
@@ -28,7 +29,7 @@ Megy a vádaskodás, Karn nem érti, miért csesztette őt a nő, erre Cygnia el
 Mivel Cetus kereket oldott és Karn is lenyugodott, az ork elkezdi összeszedni a két élőholtat, hogy rátegye a tűzre őket. Olajat öntenek a tűzre (ez volt náluk, még hoztak a Saniferumból). A testek cipelése óriási erőfeszítésbe kerül, mivel Karn erősen sérült. Cygnia odalép hozzá és...
 
 <details>
-  <summary>Csak Karn olvashatja el ezt</summary>
+  <summary>Katt ide: [Ezt CSAK Karn olvashatja el!]</summary>
 Cygnia kihasználja az alkalmat és megérinti, majd arcon csókolja Karnt, aki úgy érzi, hogy minden dühe elszállt a nő iránt, Cygnia kedvesen mosolyog rá.
 
 Igen, Cygnia levarázsolta Karnt. Ameddig nem destruálja valaki a csókmágia hatását, addig az ork képtelen lesz ártani Cygniának. Buta dolognak tartaná, és "különben is, olyan kedves nő" - ilyesmi gondolatok járnának a fejében.
