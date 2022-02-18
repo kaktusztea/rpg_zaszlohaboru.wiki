@@ -7,7 +7,7 @@ RPG kalandfolyam a MAGUS világán.
 Hősies narratíva, de földhözragadt szereplők. Erős karakterizáció, kiemelt csapatdinamika.
 
 Nincs mészárolós god-mode, a harc veszélyes és komoly ára lehet, könnyű megsérülni, a túlerő nagyon veszélyes.
-A taktika, szituációk kreatív felmérése, kihasználása jutalmazott, a [km100]((https://github.com/kaktusztea/km100/wiki)) rendszer is erősen ilyen jellegű.
+A taktika, szituációk kreatív felmérése, kihasználása jutalmazott, a [km100](https://github.com/kaktusztea/km100/wiki) rendszer is erősen ilyen jellegű.
 
 Extrém veszélyes lőfegyverek, hatékony vértek. Szituációfüggő mágia, nem automatikus/azonos hatásokkal, szóval nem egy "alternatív fizika".
 
