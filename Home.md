@@ -51,3 +51,4 @@ A 20m x 20m alapterületű és 2m mély, szabad tetejű föld börtön mind a n�
 * [A folyó (2013.09.18)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.09.18))
 * [A rendház (2013.10.05)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2013.10.05))
 * [Cetus lovag (2014.07.06)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2014.07.06))
+* [A leszámolás (2014.07.13)](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/Esem%C3%A9nyek-(2014.07.13))
