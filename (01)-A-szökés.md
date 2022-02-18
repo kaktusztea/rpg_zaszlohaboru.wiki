@@ -11,4 +11,4 @@ Load saved game - az őr kinyúvasztásától kezdve. Wev0.5 felkapja a halott �
 
 Karn őrültként rohan ki, épp elcsusszan a karddal közelítő őr mellett. Látása beszűkül, csak a táborfalat látja, arra rohan botladozva. Az őr utoléri, de kardja pont az ork mellett suhan el. Karn rátekeri láncát ellenfele kardjára, kirántja azt annak kezéből, majd tovább rohan, átvergődik a táborfalon, majd bemenekül az erdőbe, miközben üldözőinek nyílvesszői vadul sivítanak mellette. Az erdőbe érve feltámadnak vadállati érzékei, ösztönei...
 
-→ [Folytatás: A Farm](./02:-A-Farm)
+→ [Folytatás: A Farm](./(02)-A-Farm)
