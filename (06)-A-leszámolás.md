@@ -1,3 +1,5 @@
+DRAFT!!!!!!!!
+
 Vége a harcnak a Mantikor katonák ellen, Cetus lovag erősen liheg, "emberei" védelmezően körbeveszik és kivont kardjukat a parti tagjai felé tartják. Cetus felveszi "embere" levágott karját és Kyel-hez imádkozva visszailleszti azt Apur holt testére. Közben Karn szájában megkeseredik a nyál és Cygnia is érzi, hogy itt valami sötét, szentségtelen mágia munkál.
 
 **** HÁTTÉR ****
@@ -39,3 +41,5 @@ Karn nincs tisztában vele, hogy mágia hatása alá került, Dyzyg-nek pedig ne
 
 Cygnia bekötözi Karnt, de fogytán a kötszer és csak elállítani tudta a vérzést.
 Karn kiszúr a távolban a sziklafalon egy mantikor katonát, aki egészen emberfeletti módon mássza a sziklafalat és távolodik. Lőtávolon kívül van, Cygniának esélye sincs eltalálni.
+
+(2014.07.13)
