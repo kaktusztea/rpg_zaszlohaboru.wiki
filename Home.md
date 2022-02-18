@@ -12,7 +12,7 @@ A taktika, szituációk kreatív felmérése, kihasználása jutalmazott, a [km1
 Extrém veszélyes lőfegyverek, hatékony vértek. Szituációfüggő mágia, nem automatikus/azonos hatásokkal, szóval nem egy "alternatív fizika".
 
 ## Helyszín, környék, körülmények
-Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború végének legnagyobb csatája közelg. A dwoon-erv haderő közelít a Daibol hegységen keresztül a Vinali tóhoz, felderítő csapataik elszórtan portyáznak a főerők előtt. A Toroni főerőkkel való végső, hatalmas ütközet már csak napok kérdése...
+Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború végének legnagyobb csatája közelg. A dwoon&#8209;erv haderő közelít a Daibol hegységen keresztül a Vinali tóhoz, felderítő csapataik elszórtan portyáznak a főerők előtt. A Toroni főerőkkel való végső, hatalmas ütközet már csak napok kérdése...
 
 Segítségként: [Összefoglaló a XIV. Zászlóháborúról](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/A.14.zaszlohaboru.tortenete.pdf).
 
