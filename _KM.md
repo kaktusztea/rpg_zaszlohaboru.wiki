@@ -1,10 +1,10 @@
 # A Zászlóháború győztes vesztesei - KM háttéranyagok
 
-* [Háttér, az aquirok](./Hatter.md)
+* [Háttér, az aquirok](./_KM__Hatter_Aquirok)
 * NJK
-  * ["Begyűjtők" rabszolgavadász csapat](./NJK/Begyujto_dezertorvadaszok.odt)
-  * [Cygnia, a boszorkány](./NJK/Cygnia.gazda.lanya.boszi.md)
-  * [Farkasok](./NJK/Farkasok.odt)
+  * ["Begyűjtők" rabszolgavadász csapat](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Begyujto_dezertorvadaszok.odt)
+  * [Cygnia, a boszorkány](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Cygnia.gazda.lanya.boszi.md)
+  * [Farkasok](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Farkasok.odt)
 
 ---
 ## 7. alkalom terv
