@@ -1,13 +1,13 @@
 # A Zászlóháború győztes vesztesei
 RPG kalandfolyam a MAGUS világán.
 
-**Rendszer**: [km100](https://github.com/kaktusztea/km100/wiki)
+**Rendszer**: [km100](https://github.com/kaktusztea/km100/blob/master/README.md)
 
 ## Játékstílus, jelleg, hangulat
 Hősies narratíva, de földhözragadt szereplők. Erős karakterizáció: személyiségjegyek, párbeszédek kijátszása nagyon fontos. Kiemelt csapatdinamika. Események kihatnak a karakterek (JK/NJK) későbbi viselkedésére.
 
 Nincs mészárolós god-mode, a harc veszélyes és komoly ára lehet, könnyű megsérülni, a túlerő nagyon veszélyes.
-A taktika, szituációk kreatív felmérése, kihasználása jutalmazott, a [km100](https://github.com/kaktusztea/km100/wiki) rendszer is erősen ilyen jellegű.
+A taktika, szituációk kreatív felmérése, kihasználása jutalmazott, a [km100](https://github.com/kaktusztea/km100/blob/master/README.md) rendszer is erősen ilyen jellegű.
 
 Extrém veszélyes lőfegyverek, hatékony vértek, védett terület % számít, fegyver-vérttípus viszony számít. Szituációfüggő mágia, nem automatikus/azonos hatásokkal, nem egy "alternatív fizika".
 
