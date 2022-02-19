@@ -1,3 +1,0 @@
-## Második nyitó
-
-Ejha.
