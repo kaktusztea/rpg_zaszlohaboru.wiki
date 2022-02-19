@@ -22,7 +22,7 @@ A csónak utasai (emlékeztetőül):
 * Auria, Horhe legfiatalabb lánya (16 éves), ő lőtte le nyílpuskával a Begyűjtők egyik katonáját
 
 Egy jó fél napot csorognak lefelé a gyors folyású folyón, végül találnak egy lapos öblöt, ahol kikötnek.
-Karn kimászik a vízből, villám okozat égési sebeit eddig hűtötte a jéghideg folyó, de most egyre durvább fájdalom gyötri, így Cygnia tanácsára inkább visszamászik. Aves leveszi ruházatát, egy alsónadrágzatban flangál, majd meghűlés jeleit véli felfedezni magán, nagyokat tüsszent.
+Karn kimászik a vízből, villám okozta égési sebeit eddig hűtötte a jéghideg folyó, de most egyre durvább fájdalom gyötri, így Cygnia tanácsára inkább visszamászik. Aves leveszi ruházatát, egy alsónadrágzatban flangál, majd meghűlés jeleit véli felfedezni magán, nagyokat tüsszent.
 
 Shir elmegy fát gyűjteni, Auria leül egy nagy kőre Horhe mellé és a nyílpuskát továbbra is a kezében tartva biztosítja a helyzetet.
 
