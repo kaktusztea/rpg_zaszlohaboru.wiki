@@ -64,3 +64,7 @@ A 20m x 20m alapterületű és 2m mély, szabad tetejű föld börtön mind a n�
 * [A rendház (2013.10.05)](./(04)-A-rendh%C3%A1z)
 * [Cetus lovag (2014.07.06)](./(05)-Cetus-lovag-és-a-mantikorok)
 * [A leszámolás (2014.07.13)](./(06)-A-lesz%C3%A1mol%C3%A1s)
+
+---
+
+→ ⛔[KM cuccok](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/_KM)⛔
