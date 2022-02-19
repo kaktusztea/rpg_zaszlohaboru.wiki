@@ -1,4 +1,3 @@
-# Aquirok
 ## Hasss' Nissh
 Szolga aquir, Idan Va'Dreeth fajú. A Mantikor klánt tartja befolyása alatt.
 
