@@ -1,6 +1,6 @@
 # A Zászlóháború győztes vesztesei - KM háttéranyagok
 
-* [Háttér, az aquirok](./_KM__Hatter_Aquirok)
+* [Háttér, az aquirok](./_(KM)-H%C3%A1tt%C3%A9r:-az-Aquirok)
 * NJK
   * ["Begyűjtők" rabszolgavadász csapat](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Begyujto_dezertorvadaszok.odt)
   * [Cygnia, a boszorkány](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Cygnia.gazda.lanya.boszi.md)
