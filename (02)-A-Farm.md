@@ -15,7 +15,7 @@ Az üldöző csapat 3 kutyával halad utána, a másnapos Aves Peregrinusszal ke
 
 ## A farm lakói
 Egy héttel később Karn a sziklafallal határolt folyóban gázolva menekül, mikor elér egy kisebb völgybe, ahol egy farmot talál.
-Egy gazda és három lánya él itt + 3 kutya. (bővebben)
+Egy gazda és három lánya él itt + 3 kutya.
 * Horhe, a gazda
 * Cygnia, Horhe legidősebb lánya (24 éves)
 * Shir, Horhe középső lánya (20 éves)
