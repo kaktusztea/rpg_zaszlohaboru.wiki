@@ -14,7 +14,7 @@ Extrém veszélyes lőfegyverek, hatékony vértek, védett terület % számít,
 ## Helyszín, környék, körülmények
 Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború végének legnagyobb csatája közelg. A&nbsp;dwoon&#8209;erv haderő közelít a Daibol hegységen keresztül a Vinali tóhoz, felderítő csapataik elszórtan portyáznak a főerők előtt. A Toroni főerőkkel való végső, hatalmas ütközet már csak napok kérdése...
 
-→ Segédlet: [Összefoglaló a XIV. Zászlóháborúról](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/A.14.zaszlohaboru.tortenete.pdf)
+→ Segédlet: [Összefoglaló a XIV. Zászlóháborúról](./PDF/A.14.zaszlohaboru.tortenete.pdf)
 
 <details>
   <summary> Térkép: Dwyll Unió és Toron határvidéke</summary>
