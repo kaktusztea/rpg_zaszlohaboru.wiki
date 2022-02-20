@@ -36,7 +36,7 @@ A folyóvölgybe érkezik, átkel a folyón, majd vadászni készül, korgó gyo
 Nagyvad motozására lesz figyelmes. Cygnia az, épp növényeket szed.
 
 Dyzyg lovag szóba elegyedik vele, gyorsan kiderül, hogy ő annak a gazdának a lánya, akit épp keres.
-A lány lerázná, de Dyzyg ragaszkodik hozzá, hogy az apjához kísérje. A lovag felbukkanása nagy meglepődést vált ki a folyóparotn, aztán lassan tisztázzák, ki kicsoda is.
+A lány lerázná, de Dyzyg ragaszkodik hozzá, hogy az apjához kísérje. A lovag felbukkanása nagy meglepődést vált ki a folyóparton, aztán lassan tisztázzák, ki kicsoda is.
 
 Shir tüzet rak, Cygnia elkezdi a főzetet készíteni Karn számára.
 Horhe elmondja Dyzygnek, hogyan ütöttek rajtuk a zsoldosok, aztán az ork és Aves hogyan mentették meg őket.
