@@ -44,4 +44,8 @@ Két lovagja maradt vele: **Apur** és **Vela**, akik mindketten élőhalottak, 
 
 **[[#2]](./(06)-A-leszámolás#02)** Cetus halálos sebet kapott, összerogy, de még megpróbálja egy fohásszal gyógyítani magát. Ezzel gyakorlatilag élőholttá teszi magát halála pillanatában.
 
-**[[#3]](./(06)-A-leszámolás#03)** Dyzyg menne Cetus lovagot átkutatni, **de ő addigra már feleszmélt (már mint élőhalott)** és egy valószínűtlen ugrással elrúgja magát a földtől és elrohan. 
+**[[#3]](./(06)-A-leszámolás#03)** Dyzyg menne Cetus lovagot átkutatni, **de ő addigra már feleszmélt (már mint élőhalott)** és egy valószínűtlen ugrással elrúgja magát a földtől és elrohan.
+
+---
+
+↑ [KM main](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/_KM)
