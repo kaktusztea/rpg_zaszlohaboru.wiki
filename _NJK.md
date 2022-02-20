@@ -23,7 +23,7 @@ A „Begyűjtők” zsoldoscsapat vezetője. Vulgármágus, gyakorlatilag boszor
 **Háttér, jellem**
 * végtelenül udvarias, pragmatikus gondolkodású  ember
 * az emberei véleményét rendszeresen megkérdezi: ki, mit gondol a szituációról. Igyekszik "jó főnök" benyomást kelteni, az ellenfelekkel is nagyon udvarias, de nem egy jóságos ember. 
-* Céltudatos, higgadt, de nem pszichopata, csak jól uralkodik magán és igyekszik nem bosszankodni, ha nem a terv szerint alakulnak a dolgok.
+* Céltudatos, higgadt, de **nem** pszichopata, csak jól uralkodik magán és igyekszik nem bosszankodni, ha nem a terv szerint alakulnak a dolgok.
 
 ---
 
