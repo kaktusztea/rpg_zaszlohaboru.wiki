@@ -32,8 +32,7 @@ Fél napot masíroznak, leszáll az éj, szürkületkor tüzet raknak. Wev lovag
 ## A bukott pap
 Karn az éjszakai őrség során észreveszi, hogy Aves eltűnt. Keresésére indul és megtalálja a szakadék szélén egyensúlyozva, pocsolyarészegen. Épp elkapja mikor a hitehagyott pap lezuhanna. Aves ráüvölt ("hagyj békén!"). Karn ölben viszi vissza a táborba, addigra Wev már készültségbe ugrott.
 
-Másnap beszélnek Aves-szel, hogy vissza kéne mennie a Saniferumba. 
-Cygnia kedvesen, gondoskodóan bájolást mond rá (hogy ne legyen öngyi visszafelé)
+Másnap beszélnek Avesszel, hogy vissza kéne mennie a Saniferumba. Cygnia kedvesen, gondoskodóan bájolást mond rá (hogy ne legyen öngyi visszafelé).
 
 Mennek tovább a hegyes, szurdokos, keskeny sziklaösvényeken. Kb. Grand Canyon-szerű környezet. Ereszkedni kezdenek egy völgybe, ami igazából egy hatalmas gödör-szerűség, aminek a közepén egy több ösvényen át megközelíthető, 10m átmérőjű szikla tisztás fekszik. A tisztás közepén kis tábortűz ég és 3 alak üldögél.
 
