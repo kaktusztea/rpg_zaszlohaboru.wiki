@@ -56,7 +56,7 @@ Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevet
 Éjfélkor tervezték kivégezni őket, de gyors szövetségkötést követően szökés szervezésébe kezdtek. Felbosszantották az egyik katonát, aki részegen üvöltve ütlegelni kezdte zárkájuk ajtaját, véletlenül megrongálva annak lakatját...
 
 A 20m x 20m alapterületű és 2m mély, szabad tetejű föld börtön mind a négy sarkán őrök posztolnak: 2 nyílpuskás, 2 kardos.
-Bár a tábor területén mindenhol fáklyák és tábortüzek lobognak, rengeteg az árnyék. Csípős hideg van, az égbolton szikráznak a csillagok.
+Bár a hatalmas tábor területén mindenhol fáklyák és tábortüzek lobognak, rengeteg a sötét, mély árnyék, a börtön is jól-rosszul megvilágított csak. Csípős hideg van, az égbolton szikráznak a csillagok, a katonák röhögése, beszélgetése szűrődik be innen-onnan, a tábor éjszaka is nagyon él. Belső járőr különítmények cirkálnak, hogy fenntartsák a rendet.
 
 ## A kaland eddigi eseményei
 * [A szökés (2013.09.04)](./(01)-A-sz%C3%B6k%C3%A9s)
