@@ -50,7 +50,7 @@ Zavar támad a parti soraiban, aztán hátranéznek: 6 db ismeretlen harcos áll
 
 A nyílpuskás belelő Velaba, furcsa mód nem sok kárt okoz. Cetus lovag és kísérői behátrálnak a sziklafalhoz, Cygnia Dyzyg lovag mögé bújik, Karn beáll mellé. Látszik, hogy Cetusék nem kezdeményeznek, így a Mantikor harcosokkal foglalkozik a parti. 
 Cygnia rálő a sziklák közt maradt nyílpuskásra, de elvéti, majd Dyzyg lovag pajzsos fedezékében tölt újra erősen remegő kézzel, enyhén pánikolva. A lovag próbája nyugtatni, emlékeztetni az előző este tanultakra. A mantikor nyílpuskás ellő Dyzyg pajzsa mellett és 4 ÉP-s súrolós sebet ejt annak karján (átvitte a páncélt is).
-Elkezdődik a harc, Apur és Vela is beszállnak, majd Cetus lovag is megkapja az ellenfelét. Nagy hangon, Kyelhez fohászkodva támad. Dyzyg levágja első támadóját, majd a Apur két ellenfelét kezdi ütni.
+Elkezdődik a harc, Apur és Vela is beszállnak, majd Cetus lovag is megkapja az ellenfelét. Nagy hangon, Kyelhez fohászkodva támad. Dyzyg levágja első támadóját, majd Apur két ellenfelét kezdi ütni.
 
 Karn emberére akadt ellenfelében, főleg, hogy nem visel páncélt, míg a Mantikor harcos bőrvértet - ez nagy hátrány az ork számára. Karn két 6 ÉP-s sebet is bekap, de ő is megsebesíti a másikat. Az ork kezd hátrányba kerülni, átmegy védekező harcba.
 
