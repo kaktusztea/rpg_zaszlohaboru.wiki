@@ -25,9 +25,7 @@ Kiegészítő jegyzetek az egyes kalandok eseményleírásához.
 
 
 ## [(05) Cetus lovag és a mantikorok](./(05)-Cetus-lovag-%C3%A9s-a-mantikorok)
-**[[#1]](./(05)-Cetus-lovag-%C3%A9s-a-mantikorok#01)** Cetus lovag épp a smaragdot keresi, amiről azt hiszi, megmutatja a zászló helyét (valójában mást: bővebben). Azt mondták neki, hogy a Saniferum őrzi ezt a mágikus tárgyat (ez amúgy így is van).
-
-Cetus egy fanatikus Kyel paplovag, aki csapatával együtt megőrült egy csata során elszabadult Tharr pap halálakor elmondott átoktól. Megszállottan kutatják a 10. vörös lobogót, ami a Tudás lobogója (valójában nem létezik). Cetus épp egy smaragdot kutat, ami megmutatja a zászló rejtekére nyíló portál helyét, ugyanis szerinte az egy titkos, másik síkon rejtőzik. Amloisban azt mondták neki, hogy a Saniferum rendház őrzi ezt a mágikus tárgyat (ez amúgy így is van, de a smaragd egész másra jó...) (#TODO)
+**[[#1]](./(05)-Cetus-lovag-%C3%A9s-a-mantikorok#01)** Cetus egy fanatikus Kyel paplovag, aki csapatával együtt megőrült egy csata során elszabadult Tharr pap halálakor elmondott átoktól. Megszállottan kutatják a 10. vörös lobogót, ami a Tudás lobogója (valójában nem létezik). Cetus épp egy smaragdot kutat, ami megmutatja a zászló rejtekére nyíló portál helyét, ugyanis szerinte az egy titkos, másik síkon rejtőzik. Amloisban azt mondták neki, hogy a Saniferum rendház őrzi ezt a mágikus tárgyat (ez amúgy így is van, de a smaragd egész másra jó...) (#TODO)
 
 Két lovagja maradt vele: **Apur** és **Vela**, akik mindketten élőhalottak, de erről sem ők, sem Cetus nem vesznek tudomást (nem tudják). A fantatikus keresés teljesen megszállottá tette őket.
 
