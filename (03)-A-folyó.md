@@ -38,11 +38,15 @@ Nagyvad motozására lesz figyelmes. Cygnia az, épp növényeket szed.
 Dyzyg lovag szóba elegyedik vele, gyorsan kiderül, hogy ő annak a gazdának a lánya, akit épp keres.
 A lány lerázná, de Dyzyg ragaszkodik hozzá, hogy az apjához kísérje. A lovag felbukkanása nagy meglepődést vált ki a folyóparton, aztán lassan tisztázzák, ki kicsoda is.
 
+## A tűz körül
+
 Shir tüzet rak, Cygnia elkezdi a főzetet készíteni Karn számára.
 Horhe elmondja Dyzygnek, hogyan ütöttek rajtuk a zsoldosok, aztán az ork és Aves hogyan mentették meg őket.
 Dyzyg a váratlan ellentámadást javasolja, Karn még nincs olyan állapotban, hogy birokra keljen a túlerővel.
 
 Felmerül, hogy Cygnia kolostora - ahol tanult -, csak 1 napi járóföldre van, ott talán meg tudják gyógyítani Karnt. Cygnia viszont nem nagyon akarja odavinni őket.
+
+## A vajákos
 
 Ekkor fodrozódni kezd a folyó vize és halként tátogva felbukkan a vízből a Vérköpő klán vajákosa: **Kash'or**.
 Hosszú, raszta haja átázva csöpög. Kihányja a vizet, amit eddig lélegzett, majd köszön - Karn, aki épp mellette hűsölt a vízben, eléggé megrémül. Kash'or köszönti Dyzyg lovagot: well done, szép munka volt ott a barlangoknál..
