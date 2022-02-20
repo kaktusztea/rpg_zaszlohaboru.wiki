@@ -1,9 +1,10 @@
 ## Tervek
-Kash'or kérdezősködik az üldözőkről.
+Kash'or kérdezősködik az üldözőkről. <a name="01">**(#1)**</a>
 
 A parti részéről megy a gondolkodás, hogy most akkor mégis mi a prioritás: a Halász, a Kash'or által felajánlott küldetés, vagy Karn meggyógyítása. Nem jutnak dűlőre, este lesz, mindenki elalszik kivéve Dyzyg lovagot, aki őrködik.
 
 ## Farkasok
+<a name="02">**(#2)**</a>
 Sajnos Shir éppen akkor megy el a bokorba pisilni, mikor farkasok bukkannak fel. Karn megérzi a szagukat. Shir rövid sikolya hallatszik, majd előugranak a farkasok. Auria gyorsan lelövi az elsőt, majd Peregrinus ugrik oda hozzá és Horhéhoz, és a csónakhoz tereli őket.
 Dyzyg és Karn alkot sort a farkasok előtt, 3-3 db jut mindkettőjükre. Cygnia mögöttük áll.
 Kash'or a tűznél alszik, nem ébred fel.
@@ -43,6 +44,7 @@ Auria közben elejtett egy kőszáli kecskét. Bejön apjával együtt a rendhá
 Karn egy ősöreg fa odvában/bölcsőjében ébred, sebei eltűntek, a fájdalom emléke még megvan. 5 ÉP-je van, óránként 1 tér vissza.
 
 A társak összegyűlnek, a rendház vezetőjét kérdik, hogy hálálhatnák meg. Azt a választ kapják, hogy van egy megszállott lovag a környéken, aki egy látó smaragdot keres. Amloisban járt legutóbb, ahol valaki azt mondta neki, hogy a Saniferum őrzi ezt a mágikus tárgyat.
+<a name="03">**(#3)**</a>
 
 A Saniferum kémei szóltak a rendháznak, hogy mire számítsanak. A csapatot arra kéri, térítsék el a lovagot a rendház irányából.
 
