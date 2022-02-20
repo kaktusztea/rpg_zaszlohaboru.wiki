@@ -46,7 +46,7 @@ Felmerül, hogy Cygnia kolostora - ahol tanult -, csak 1 napi járóföldre van,
 
 Ekkor fodrozódni kezd a folyó vize és halként tátogva felbukkan a vízből a Vérköpő klán vajákosa: **Kash'or**.
 Hosszú, raszta haja átázva csöpög. Kihányja a vizet, amit eddig lélegzett, majd köszön - Karn, aki épp mellette hűsölt a vízben, eléggé megrémül. Kash'or köszönti Dyzyg lovagot: well done, szép munka volt ott a barlangoknál..
-Elül a hüledezés, mindenki elmagyarázza, ki, kicsoda, Kash'or leül a tűz mellé.
+Elül a hüledezés, mindenki elmagyarázza, ki kicsoda, Kash'or leül a tűz mellé.
 
 Készül a terv az üldözők elleni támadásról, nincs nagy haladás.
 Kash'or félrevonja Dyzyg lovagot és elmondja, hogy gazdája örülne, ha elvállalna egy újabb megbízást:
