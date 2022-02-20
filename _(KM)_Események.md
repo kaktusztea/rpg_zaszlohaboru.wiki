@@ -18,6 +18,6 @@ Kiegészítő jegyzetek az egyes kalandok eseményleírásához.
 
 **[[#2]](./(04)-A-rendház#02)** Éjszaka Kash'or farkasokat idéz a tábor köré - tervét szolgálandóan. 
 
-**[[#3]](./(04)-A-rendház#03)** A társak összegyűlnek, a rendház - látszólagos - vezetőjét kérdik, hogy hálálhatnák meg. Azt a választ kapják, hogy van egy megszállott lovag a környéken, aki egy látó smaragdot keres. Amloisban járt legutóbb, ahol valaki azt mondta neki, hogy a Saniferum őrzi ezt a mágikus tárgyat. **Ez amúgy tényleg így van.**
+**[[#3]](./(04)-A-rendház#03)** A társak összegyűlnek, a rendház - **látszólagos** - vezetőjét kérdik, hogy hálálhatnák meg. Azt a választ kapják, hogy van egy megszállott lovag a környéken, aki egy látó smaragdot keres. Amloisban járt legutóbb, ahol valaki azt mondta neki, hogy a Saniferum őrzi ezt a mágikus tárgyat. **Ez amúgy tényleg így van.**
 
 
