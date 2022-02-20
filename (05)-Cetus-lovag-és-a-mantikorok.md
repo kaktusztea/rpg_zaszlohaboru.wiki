@@ -27,13 +27,14 @@ A csapat elindul a Saniferum rendházból, Horhe és Auria ottmaradnak, Cygnia e
 
 Aves Peregrinus elég ittas és totálisan maga alatt van. A Saniferum aurája benne is feloldotta az elnyomott traumákat és felszínre tört a sok kudarc, Arel elvesztett kegye és az önértékelés hiánya. Ezt nem képes elviselni, még inkább az ital felé fordul.
 
-Fél napot masíroznak, leszáll az éj, szürkületkor tüzet raknak. Wev lovag Cygniát oktatja a harctéri fílingre és a nyílpuska gyorsabb újratöltésére. Aves magába roskadva hallgat és iszik. Karn lassan teljesen visszanyeri erejét. Érzékei nagyon élesek: nagyon gyenge rothadás szagot érez a távolból. Naplementekor, a szürkület beköszönte után a keleti látóhatár villódzni látszik. Jó 100 mérőfal is lehet, de még így is látszanak a zászlóháború hatalmas ütközetének fényei.
+Fél napot masíroznak, leszáll az éj, szürkületkor tüzet raknak. Wev lovag Cygniát oktatja a harctéri fílingre és a nyílpuska gyorsabb újratöltésére. Aves magába roskadva hallgat és iszik. Karn lassan teljesen visszanyeri erejét. Érzékei rendkívül élesek: nagyon gyenge rothadás szagot érez a távolból. Naplementekor, a szürkület beköszönte után a keleti látóhatár villódzni látszik. Jó 100 mérőfal is lehet, de még így is látszanak a zászlóháború hatalmas ütközetének fényei.
 
+## A bukott pap
 Karn az éjszakai őrség során észreveszi, hogy Aves eltűnt. Keresésére indul és megtalálja a szakadék szélén egyensúlyozva, pocsolyarészegen. Épp elkapja mikor a hitehagyott pap lezuhanna. Aves ráüvölt ("hagyj békén!"). Karn ölben viszi vissza a táborba, addigra Wev már készültségbe ugrott.
 
 Másnap beszélnek Aves-szel, hogy vissza kéne mennie a Saniferumba. 
 Cygnia kedvesen, gondoskodóan bájolást mond rá (hogy ne legyen öngyi visszafelé)
- 
+
 Mennek tovább a hegyes, szurdokos, keskeny sziklaösvényeken. Kb. Grand Canyon-szerű környezet. Ereszkedni kezdenek egy völgybe, ami igazából egy hatalmas gödör-szerűség, aminek a közepén egy több ösvényen át megközelíthető, 10m átmérőjű szikla tisztás fekszik. A tisztás közepén kis tábortűz ég és 3 alak üldögél.
 
 Ezek hárman nem mások mint maga Cetus paplovag és két kísérője (Apur és Vela). Mellettük egy hatalmas, durva vászonból készült zsák fekszik, amely néha megvonaglik!
