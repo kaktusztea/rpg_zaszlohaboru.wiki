@@ -30,6 +30,21 @@ Horhe, a farm gazdájának legidősebb lánya (24 éves), akit titokban boszork�
 
 </details>
 
+---
+
+<details>
+  <summary>Kash'or</summary>
+
+A Vérköpő klán vajákosa
+
+* állatmágiák (átalakulás, állat tulajdonságok felvétele, álatok hívása)
+* méregmágia
+* vérmágia (gyógyítás is áldozással)
+
+**Események**
+* Némi alkudozás után beállt a Begyűjtők közé [bővebben](./(05)-Cetus-lovag-%C3%A9s-a-mantikorok#intermezzo).  
+
+</details>
 
 
 ---
