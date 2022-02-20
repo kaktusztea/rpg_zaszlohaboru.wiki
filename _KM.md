@@ -4,7 +4,7 @@ KM háttéranyagok a kalandhoz.
 * [Események (KM plusz háttérinfók)](./_(KM)_Események)
 * [NJK](./_NJK)
 
-TODO: MOVE THIS NJK STUFF
+🔶TODO: MOVE THIS NJK STUFF
   * ["Begyűjtők" rabszolgavadász csapat](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Begyujto_dezertorvadaszok.odt)
   * [Cygnia, a boszorkány](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Cygnia.gazda.lanya.boszi.md)
   * [Farkasok](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Farkasok.odt)
@@ -39,7 +39,7 @@ TODO: MOVE THIS NJK STUFF
 Kash'or ajánlotta a partinak, mint lehetséges megbízást, hogy el kell őt rabolni (csak trükkösen előadva, mintha a Vérköpő klán elrabolt másodszülötte lenne). A megbízást a parti végül nem vállalta el.
 * <a name="saniferum">**Saniferum boszorkányrend**</a>: Cygnia itt tanult, 2 napnyira van a farmtól. Jó boszorkányok a tagjai. Egy nagyon öreg elf vezeti őket.
   * Rendfőnök: Lacerta  (Gyík csillagképből jön a név)
-* Vérköpő klán: a Daibol hegység közepén rejtőző klán. (#TODO: NJK file)
+* Vérköpő klán: a Daibol hegység közepén rejtőző klán. (🔶TODO: NJK file)
 
 
 ## Vegyes ötletek
