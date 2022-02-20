@@ -37,8 +37,7 @@ A Daibol hegység belsejének legnagyobb civilizált központja Amlois városa (
 ### Klánok
 A kaland kezdetén Wev Dyzyg, Attila rablólovagja az alábbi 3 klánt ismeri felületesen (de ennél több van):
 * Vérköpő klán (erős nomád befolyással)
-* Mantikor klán: Toroni szakadárok alapították, azóta egy "kissé" sötétebb befolyás terjedt ki rájuk. 
-       Lásd bővebben a saját szócikkét!  
+* Mantikor klán: Toroni szakadárok alapították, azóta erősen szektásodott, titkolózóak, rejtőzködőek, a rendházuk helye ismeretlen. Hívei általában sűrűn tetováltak, vagy egyéb extrém külső testmódosítással élnek.
 * Csendes-út klán (valami szerzetesfélék állítólag)
 
 ## Karakterek
