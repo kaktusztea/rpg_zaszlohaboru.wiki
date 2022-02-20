@@ -25,6 +25,8 @@ A „Begyűjtők” zsoldoscsapat vezetője. Vulgármágus, gyakorlatilag boszor
 * az emberei véleményét rendszeresen megkérdezi: ki, mit gondol a szituációról. Igyekszik "jó főnök" benyomást kelteni, az ellenfelekkel is nagyon udvarias, de nem egy jóságos ember. 
 * Céltudatos, higgadt, de nem pszichopata, csak jól uralkodik magán és igyekszik nem bosszankodni, ha nem a terv szerint alakulnak a dolgok.
 
+---
+
 ### Dühös (Omm'thass)
 
 "A Halász" első embere. Fél nomád, fél tiadlani ex-elitkatona, a szökevények utáni hajsza mestere. Kiváló nyomolvasó, brutális harcos. A stílusa ötvözi a barbár erőt és vadságot a harcművészek pontos hatékonyságával és gördülékeny mozgásával.
@@ -33,6 +35,13 @@ A „Begyűjtők” zsoldoscsapat vezetője. Vulgármágus, gyakorlatilag boszor
 
 **Háttér, jellem**: Keveset beszél.
 
+---
+### Aquailo
+A Halász egyik zsoldosa. A farmon Cygnia csókmágiával elbűvölte. Ezt azóta a Halász már semlegesítette.
+
+---
+### Cygnus
+Szintén a Halász egyik zsoldosa.
 
 </details>
 
