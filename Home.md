@@ -18,7 +18,7 @@ Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború v�
 
 <details>
   <summary> Térkép: Dwyll Unió és Toron határvidéke</summary>
-[[Terkepek/Eszaki.Ynev.domborzat.Szovetseg.Toron.hatar.marked.jpg]]
+[[Terkepek/Eszaki.Ynev.domborzat.Szovetseg.Toron.hatar.marked.Amlois.jpg]]
 </details>
 
 <details>
