@@ -17,7 +17,7 @@ A Begyűjtők vezetője
 <details>
   <summary>Cygnia a boszorkány</summary>
 
-Horhe, a farm gazdájának legidősebb lánya (24 éves), akit titokban boszorkány praktikákra is megtanítottak a javasasszonyok boszorkány kolostorában [Saniferum](./_KM#saniferum)
+Horhe, a farm gazdájának legidősebb lánya (24 éves), akit titokban boszorkány praktikákra is megtanítottak a javasasszonyok boszorkány kolostorában a [Saniferumban](./_KM#saniferum).
 
 </details>
 
