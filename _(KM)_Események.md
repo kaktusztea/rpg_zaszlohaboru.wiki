@@ -4,7 +4,9 @@ Kiegészítő jegyzetek az egyes kalandok eseményleírásához.
 **(1)** -
 
 ## [(02) A farm](./(02)-A-Farm)
-**(1)** Cygnia csókmágiával elbájolta támadóját, Aquailót.
+**[(1)](./(02)-A-Farm#01)** Cygnia csókmágiával elbájolta támadóját, Aquailót.
+
+
 
 **(2)** Cygnia mágiája épphogy hat Aquailóra, nem túl erős, a zsoldos ezért vívódik nagyon.
 
