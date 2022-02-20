@@ -85,7 +85,7 @@ Eddigi élete során eleget ölt már ahhoz, hogy ne akarjon többet, ellenfelei
 
 ##  Alapszituáció
 XIV. Zászlóháború, 3695, Vinali csata előtt.
-Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevetésen szóváltásba keveredett az inkompetens szakaszvezetővel, akit ájultra vert. A félholt felettest az al&#8209;szakaszvezető, Wev0 halottnak nyilvánította, aminek előmeneteli okai voltak, ugyanis Wev0 volt a vezetői poszt várományosa. A szakaszvezető viszont túlélte, ez kiderült és Wev0-t letartóztatták, majd az addigra már őrizetben levő udvari orkkal együtt az északi erők táborában levő ideiglenes föld-börtönbe zárták. Wev0-t előzetesen kihallgatta a parancsnok, Karnt annyira nem veszik emberszámba, így őt csak simán bedobták a dutyi gödrébe.
+Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevetésen elvesztette szakaszvezetőjét (lelőtték), majd szóváltásba keveredett annak inkompetens helyettesével, akit ájultra vert. A félholt felettest a rangban utána következő Wev0 - akivel az ork az elmúlt hetekben összebarátkozott - halottnak nyilvánította, amelynek előmeneteli okai voltak, ugyanis Wev0 volt a szakaszvezetői poszt következő várományosa. Az ideiglenes szakaszvezető viszont túlélte, ez kiderült és Wev0-t letartóztatták, majd az addigra már őrizetben levő udvari orkkal együtt az északi erők táborában levő ideiglenes föld-börtönbe zárták. Wev0-t előzetesen kihallgatta a parancsnok, Karnt annyira nem veszik emberszámba, így őt csak simán bedobták a dutyi gödrébe.
 
 Éjfélkor tervezték kivégezni őket, de gyors szövetségkötést követően szökés szervezésébe kezdtek. Felbosszantották az egyik katonát, aki részegen üvöltve ütlegelni kezdte zárkájuk ajtaját, véletlenül megrongálva annak lakatját...
 
