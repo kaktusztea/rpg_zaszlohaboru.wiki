@@ -1,3 +1,5 @@
+↑ [KM main](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/_KM)
+
 Kiegészítő jegyzetek az egyes kalandok eseményleírásához.
 
 ## [(01) A szökés](./(01)-A-sz%C3%B6k%C3%A9s)
