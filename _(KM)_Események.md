@@ -3,7 +3,7 @@
 Kiegészítő jegyzetek az egyes kalandok eseményleírásához.
 
 ## [(01) A szökés](./(01)-A-sz%C3%B6k%C3%A9s)
-**[[#1]](./(01)-A-sz%C3%B6k%C3%A9s)** -
+Nem volt titkos infó.
 
 
 ## [(02) A farm](./(02)-A-Farm)
