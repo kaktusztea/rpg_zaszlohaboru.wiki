@@ -51,7 +51,7 @@ Elül a hüledezés, mindenki elmagyarázza, ki, kicsoda, Kash'or leül a tűz m
 Készül a terv az üldözők elleni támadásról, nincs nagy haladás.
 Kash'or félrevonja Dyzyg lovagot és elmondja, hogy gazdája örülne, ha elvállalna egy újabb megbízást:
 A Mantikor klántól kéne megszöktetni egy foglyot: **Ser Kollari**, a Vérköpő házfő másodszülöttje. Cserébe felszerelés, vendégeskedés a Vérköpőknél 1 hétig. Választott ló, felszerelés.
-A szöktetést legkésőbb 3 nap múlva meg kell ejteni. Kash'or megjegyzi, hogy igazából 3 nap múlva csak a fogoly karját vágják le, teljesen 5 nap múlva végzik ki. <a name="01">**(#1)**</a>
+A szöktetést legkésőbb 3 nap múlva meg kell ejteni. Kash'or megjegyzi, hogy igazából 3 nap múlva csak a fogoly karját vágják le, teljesen 5 nap múlva végzik ki. <a name="01">**(⭕1)**</a>
 
 Karn és Aves is érdeklődik a küldetés iránt, Kash'or végül rááll, hogy ők is mehessenek és ők is részesülhetnek cserébe a wellness hétvégéből. Cygnia odalép: én is megyek, közben jelentőségteljesen apjára néz. "Úgy tűnik már nem vagyok a család tagja..."
 
