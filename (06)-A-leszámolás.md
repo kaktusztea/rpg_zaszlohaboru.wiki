@@ -20,6 +20,7 @@ Karn sebei az előző harcból még mindig véreznek (további -1; -1 ÉP levon�
 Cygnia elterül, aztán nagy nehezen összeszedi magát, bőgve elmegy a nyílpuskáért, majd visszajön komor arccal és törökülésben leül Karn-nal szemben.
 
 \- Cygnia: "Nnna. Akkor először is nem megyünk vissza a Saniferumba (**szipp-szipp**, törölgeti könnyes-piszkos arcát). Másodszor... ha még egyszer kezet emelsz rám, megöllek."
+
 \- Karn: "Hülye kurva."
 
 Erre Cygnia vállon lövi Karnt (-6 ÉP), akinek így már csak 4 ÉP-je marad. Karn a tőréért nyúl és már belevágáná Cygniába, de Dyzyg közéjük lép ("Mindenki nyugodjon le a picsába!"). Közben Cygnia remegve újratölt.
