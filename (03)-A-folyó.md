@@ -60,7 +60,8 @@ A szöktetést legkésőbb 3 nap múlva meg kell ejteni. Kash'or megjegyzi, hogy
 Karn és Aves is érdeklődik a küldetés iránt, Kash'or végül rááll, hogy ők is mehessenek és ők is részesülhetnek cserébe a wellness hétvégéből. Cygnia odalép: én is megyek, közben jelentőségteljesen apjára néz. "Úgy tűnik már nem vagyok a család tagja..."
 
 Dyzyg és a többiek annyira nem örülnek, mert a lány nem tud harcolni, stb.
-- "Tudok bánni a nyílpuskával" - így a lány. Igen ám, de az egyetlen nyílpuska Auriánál van.
+
+\- "Tudok bánni a nyílpuskával" - így a lány. Igen ám, de az egyetlen nyílpuska Auriánál van.
 
 (2013.09.18)
 
