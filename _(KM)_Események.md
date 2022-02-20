@@ -1,4 +1,4 @@
-↑ [KM main](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/_KM)
+↑ [KM main](./_KM)
 
 Kiegészítő jegyzetek az egyes kalandok eseményleírásához.
 
@@ -48,4 +48,4 @@ Két lovagja maradt vele: **Apur** és **Vela**, akik mindketten élőhalottak, 
 
 ---
 
-↑ [KM main](https://github.com/kaktusztea/rpg_zaszlohaboru/wiki/_KM)
+↑ [KM main](./_KM)
