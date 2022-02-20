@@ -34,7 +34,7 @@ Karn az éjszakai őrség során észreveszi, hogy Aves eltűnt. Keresésére in
 
 Másnap beszélnek Avesszel, hogy vissza kéne mennie a Saniferumba. Cygnia kedvesen, gondoskodóan bájolást mond rá (hogy ne legyen öngyi visszafelé).
 
-Mennek tovább a hegyes, szurdokos, keskeny sziklaösvényeken. Kb. Grand Canyon-szerű környezet. Ereszkedni kezdenek egy völgybe, ami igazából egy hatalmas gödör-szerűség, aminek a közepén egy több ösvényen át megközelíthető, 10m átmérőjű szikla tisztás fekszik. A tisztás közepén kis tábortűz ég és 3 alak üldögél.
+Mennek tovább a hegyes, szurdokos, keskeny sziklaösvényeken. Kb. Grand Canyon-szerű környezet. Ereszkedni kezdenek egy völgybe, ami igazából egy hatalmas gödör-szerűség, aminek a közepén egy - több ösvényen át megközelíthető -, 10m átmérőjű szikla tisztás fekszik. A tisztás közepén kis tábortűz ég és 3 alak üldögél.
 
 Ezek hárman nem mások mint maga Cetus paplovag és két kísérője (Apur és Vela). Mellettük egy hatalmas, durva vászonból készült zsák fekszik, amely néha megvonaglik!
 
