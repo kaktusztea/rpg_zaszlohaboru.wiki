@@ -23,7 +23,9 @@ Kash'or elkezd alkudozni, információt kínál a szökevény orkról és társa
 Megállapodnak, hogy a folyópart mellett, de az erdőben befele, a nem susnyás részen mennek tovább. Így a lovakat nem kell hátrahagyni. 
 
 ## A Saniferum elhagyása
-A csapat elindul a Saniferum rendházból, Horhe és Auria ottmaradnak, Cygnia elköszön tőlük, mert csatlakozik a csapathoz. A parti tagjai felismerik benne a "Kalandozó" princípiumot :) Aves Peregrinus elég ittas és totálisan maga alatt van. A Saniferum aurája benne is feloldotta az elnyomott traumákat és felszínre tört a sok kudarc, Arel elvesztett kegye és az önértékelés hiánya. Ezt nem képes elviselni, még inkább az ital felé fordul.
+A csapat elindul a Saniferum rendházból, Horhe és Auria ottmaradnak, Cygnia elköszön tőlük, mert csatlakozik a csapathoz. A parti tagjai felismerik benne a "Kalandozó" princípiumot 🙂
+
+Aves Peregrinus elég ittas és totálisan maga alatt van. A Saniferum aurája benne is feloldotta az elnyomott traumákat és felszínre tört a sok kudarc, Arel elvesztett kegye és az önértékelés hiánya. Ezt nem képes elviselni, még inkább az ital felé fordul.
 
 Fél napot masíroznak, leszáll az éj, szürkületkor tüzet raknak. Wev lovag Cygniát oktatja a harctéri fílingre és a nyílpuska gyorsabb újratöltésére. Aves magába roskadva hallgat és iszik. Karn lassan teljesen visszanyeri erejét. Érzékei nagyon élesek: nagyon gyenge rothadás szagot érez a távolból. Naplementekor, a szürkület beköszönte után a keleti látóhatár villódzni látszik. Jó 100 mérőfal is lehet, de még így is látszanak a zászlóháború hatalmas ütközetének fényei.
 
