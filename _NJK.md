@@ -2,6 +2,7 @@
 
 Nem játékos karakterek adatlapjai és leírásai
 
+---
 <details>
   <summary>Begyűjtők zsoldoscsapat</summary>
 
