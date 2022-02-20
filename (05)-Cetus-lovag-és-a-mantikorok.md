@@ -7,7 +7,7 @@
 
 ## Körülmények
 * A távolban hatalmas füstoszlopok nyúlnak az ég felé
-* Kavarog a manaháló: varázslatok 50% eséllyel besülnek <a name="01">**(⭕1)**</a>
+* Kavarog a manaháló <a name="01">**(⭕1)**</a>
 * Cetus lovag portyázik a környéken
 
 ## Készülődés a farmon
