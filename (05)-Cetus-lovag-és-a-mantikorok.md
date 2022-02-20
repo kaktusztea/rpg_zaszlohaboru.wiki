@@ -35,6 +35,8 @@ Mennek tovább a hegyes, szurdokos, keskeny sziklaösvényeken. Kb. Grand Canyon
 
 Ezek hárman nem mások mint maga Cetus paplovag és két kísérője (Apur és Vela). Mellettük egy hatalmas, durva vászonból készült zsák fekszik, amely néha megvonaglik!
 
+<a name="01">**(#1)**</a>
+
 ## Cetus lovag
 A parti lassan leereszkedik, Karn orrát egyre durvábban facsarja a bomlás félreismerhetetlen szaga. Az üldögélők észreveszik őket és felpattannak. Elkezdődik a ki-vagy-mit-akarsz feszítés. Először még elő is adja a parti nekik, hogy egy lovagot keresnek :)
 Cetus bemutatkozik, Apur és Vela pedig kivont karddal, arcukat kendővel fedve, mozdulatlanul állnak. A zsák néha megvonaglik.
