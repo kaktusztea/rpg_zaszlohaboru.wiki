@@ -51,10 +51,12 @@ A kaland kezdetén Wev Dyzyg, Attila rablólovagja az alábbi 3 klánt ismeri fe
 
 ##  Alapszituáció
 XIV. Zászlóháború, 3695, Vinali csata előtt.
-Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevetésen szóváltásba keveredett az inkompetens szakaszvezetővel, akit ájultra vert. A félholt felettest az al-szakaszvezető, Wev0 halottnak nyilvánította, aminek előmeneteli okai voltak, ugyanis Wev0 volt a vezetői poszt várományosa. A szakaszvezető viszont túlélte, ez kiderült és Wev0-t letartóztatták, majd az addira már őrizetben levő udvari orkkal együtt az északi erők táborában levő ideiglenes föld-börtönbe zárták. Wev0-t előzetesen kihallgatta a parancsnok, Karnt annyira nem veszik emberszámba, így őt csak simán bedobták a dutyi gödörébe.
+Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevetésen szóváltásba keveredett az inkompetens szakaszvezetővel, akit ájultra vert. A félholt felettest az al-szakaszvezető, Wev0 halottnak nyilvánította, aminek előmeneteli okai voltak, ugyanis Wev0 volt a vezetői poszt várományosa. A szakaszvezető viszont túlélte, ez kiderült és Wev0-t letartóztatták, majd az addira már őrizetben levő udvari orkkal együtt az északi erők táborában levő ideiglenes föld-börtönbe zárták. Wev0-t előzetesen kihallgatta a parancsnok, Karnt annyira nem veszik emberszámba, így őt csak simán bedobták a dutyi gödrébe.
 
 Éjfélkor tervezték kivégezni őket, de gyors szövetségkötést követően szökés szervezésébe kezdtek. Felbosszantották az egyik katonát, aki részegen üvöltve ütlegelni kezdte zárkájuk ajtaját, véletlenül megrongálva annak lakatját...
+
 A 20m x 20m alapterületű és 2m mély, szabad tetejű föld börtön mind a négy sarkán őrök posztolnak: 2 nyílpuskás, 2 kardos.
+Bár a tábor területén mindenhol fáklyák és tábortüzek lobognak, rengeteg az árnyék. Csípős hideg van, az égbolton szikráznak a csillagok.
 
 ## A kaland eddigi eseményei
 * [A szökés (2013.09.04)](./(01)-A-sz%C3%B6k%C3%A9s)
