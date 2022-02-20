@@ -36,7 +36,10 @@ Két lovagja maradt vele: **Apur** és **Vela**, akik mindketten élőhalottak, 
 
 **Apur és Vela végzete**: a tábortűzi harcban Vela fejét végül Karn csapta szét csatabárddal, Apurt pedig Dyzyg lovag hasította szét fentről - fejtől torzóig. Testeiket Dyzyg lovag elégette.
 
-**[[#2]](./(05)-Cetus-lovag-%C3%A9s-a-mantikorok#02)** 
 
-**[[#3]](./(05)-Cetus-lovag-%C3%A9s-a-mantikorok#03)** 
+## [(06) A leszámolás](./(06)-A-leszámolás)
+**[[#1]](./(06)-A-leszámolás#01)** Cetus lovag gyógyítása már nekromancia, de ő ezt nem tudja, azt hiszi emberei élnek és ő Kyel erejével gyógyítja őket. A parti tagjait - ha hagyták volna - szintén meggyógyította volna, de sebeik szürkék lettek volna és 1-2 ÉP-vel mindig a max alatt lennének (nem nyerik vissza). Ez viszont végül szerencsére elmaradt.
 
+**[[#2]](./(06)-A-leszámolás#02)** Cetus halálos sebet kapott, összerogy, de még megpróbálja egy fohásszal gyógyítani magát. Ezzel gyakorlatilag élőholttá teszi magát halála pillanatában.
+
+**[[#3]](./(06)-A-leszámolás#03)** Dyzyg menne Cetus lovagot átkutatni, **de ő addigra már feleszmélt (már mint élőhalott)** és egy valószínűtlen ugrással elrúgja magát a földtől és elrohan. 
