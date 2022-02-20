@@ -41,8 +41,25 @@ A kaland kezdetén Wev Dyzyg, Attila rablólovagja az alábbi 3 klánt ismeri fe
 * Csendes-út klán (valami szerzetesfélék állítólag)
 
 ## Karakterek
-* Wev Dyzyg, a dwoon rablólovag ([karakterlap ods](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/JK/Attila_Dyzyg_rablolovag_v7.0_5szint.ods))
-* Karn, a szökött rabszolga udvari ork ([karakterlap ods](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/JK/David.udvariork_v7.0_5szint_v2.ods))
+<details>
+  <summary>Wev Dyzyg, a dwoon rablólovag</summary>
+
+([karakterlap ods](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/JK/Attila_Dyzyg_rablolovag_v7.0_5szint.ods))
+
+Wev Dyzyg, 24 éves rablólovag..
+A legatyásodás/birtokvesztés sztori: aput egy erősebb báró ebrudalta ki a birtokból. Ő fiatalkorú fiával (vele) és a földbirtokos korában összegyűjtött fegyverzettel és felszerelésével zsoldoslovagnak állt a dwyll légióban valamelyik aktuális, mondjuk toronos vagy orkos hadjáratra. Hosszú éveken keresztül mászkáltak a légióval mindenféle a Daibol-hegység
+stratégiailag nélkülözhetetlen, festőien kopár fennsíkjain, szeles hágóin és sötét erdős völgyeiben. A se vég, se posztó állapot hamar utolérte a légiót, "önellátásra" rendezkedett be, akinek volt egy kis esze és gyomra hozzá.
+
+Az öreg lovagot itt érte a vég, egyik sebesüléséből nem sikerült lábra állnia (dacára Kash'or a vajákos ténykedésének). Dyzyg lovag az azóta eltelt évek alatt mindenkinek áruba bocsátotta képzettségét és munkaerejét. Ha akadt megbízás, magánkonfliktusokat oldott meg a szórványos felföldi klánok között. Épp megbízás és pénz nélkül vadászik az erdőben, éhezni ilyen körülmények közt sem szokott. Úton van egy távoli tanyára, ahol a gazdának három lánya van. Az egyiket biztos lóra kapja...
+
+</details>
+
+<details>
+  <summary>Karn, a szökött rabszolga udvari ork</summary>
+
+([karakterlap ods](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/JK/David.udvariork_v7.0_5szint_v2.ods))
+
+</details>
 
 ## NJK
 * Aves Peregrinus: Marci karaktere volt, de 2014.07.06-án átváltozott NJK állapotba, miután Marci megjelenése erősen random volt... Iszákos Arel pap, aki nem méltó Arel kegyére, így elvesztette szakrális hatalmát, ettől teljesen összeomlott, lelki ronccsá vált. Fájdalmát itallal próbálja elnyomni, amit nem is bír túl jól.
