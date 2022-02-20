@@ -1,3 +1,5 @@
+↑ [KM main](./_KM)
+
 ## Hasss' Nissh
 Szolga aquir, Idan Va'Dreeth fajú. A Mantikor klánt tartja befolyása alatt.
 
@@ -14,3 +16,5 @@ Lakhelye: #TODO
 ## Pekkkt'
 Nemes aquir, Hasss'Nissh nemzője és anyjának "anyja".
 
+---
+↑ [KM main](./_KM)
