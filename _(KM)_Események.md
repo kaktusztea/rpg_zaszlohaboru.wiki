@@ -1,4 +1,10 @@
 Kiegészítő jegyzetek az egyes kalandok eseményleírásához.
 
-## [A szökés](./(01)-A-sz%C3%B6k%C3%A9s)
-### (1)
+## [(01) A szökés](./(01)-A-sz%C3%B6k%C3%A9s)
+## (1) -
+
+[(02) A farm](./(02)-A-Farm)
+#### (1) Cygnia csókmágiával elbájolta támadóját, Aquailót.
+#### (2) Cygnia mágiája épphogy hat Aquailóra, nem túl erős, a zsoldos ezért vívódik nagyon.
+#### (3) A Halász 2. villáma már sokkal gyengébb volt - fogy a mana 🙂
+
