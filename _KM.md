@@ -30,7 +30,7 @@
 
 ## Klánok
 * Mantikor: Toroni gyökerű klán (szökött toroni katonák, tisztek alapították), de egy aquir szolga (Hasss' Nissh) befolyása alá kerültek. Őt imádják torz formában.
-* Saniferum boszkorkányrend: Cygnia itt tanult, 2 napnyira van a farmtól. Jó boszorkányok a tagjai. Egy nagyon öreg elf vezeti őket.
+* <a name="sanigerum">**Saniferum boszorkányrend**</a>: Cygnia itt tanult, 2 napnyira van a farmtól. Jó boszorkányok a tagjai. Egy nagyon öreg elf vezeti őket.
   * Rendfőnök: Lacerta  (Gyík csillagképből jön a név)
 * Vérköpő klán: a Daibol hegység közepén rejtőző klán. (#TODO: NJK file)
 
