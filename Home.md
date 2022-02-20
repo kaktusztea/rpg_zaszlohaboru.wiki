@@ -59,6 +59,23 @@ Az öreg lovagot itt érte a vég, egyik sebesüléséből nem sikerült lábra 
 
 ([karakterlap ods](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/JK/David.udvariork_v7.0_5szint_v2.ods))
 
+Egy nemesi családot szolgáló udvari ork „törzs” tagja, gyermekkorától a család fegyveres szolgálatára képezték/nevelték. Tizenéves korában kezdett föltűnni neki, hogy a nemesi család kb. vele egykorú legidősebb férfisarja - leendő gazdája, akiért az életét is adnia kell - tulajdonképpen egy tehetségtelen barom. Ennek a lassan kibontakozó felismerésnek a hatására kételkedni kezdett az egész rendszerben - miért kell neki engedelmeskedni egy minden tekintetben szarabb valakinek, csak mert ő udvari ork? Amit ő amúgy is pozitívumként lát - a többi fajok tagjai nem csak hogy puhányok, de alig látnak éjszaka, és szagokat sem éreznek. Persze maradt „a helyén”, de egyre rosszabb szolgálatot végzett, ezért nem nagy szívfájdalommal tették be az épp kitörő háborúba indítottak közé.
+
+Egy kisebb nyílpuskás felderítő csapat mellé osztották be, ahol találkozott Wev0 (másik JK karakterével), és kivívták egymás kölcsönös megbecsülését. A hatalmas teherbírású, egész napos menet után sem elfáradó, sötétben is látó és remek szaglású és nyomolvasó képességű udvari ork kiváló szolgálatot tett itt.
+
+A háború vége felé egy kisebb csapattal vett részt egy bevetésen, ahol a parancsnokukat íjászok lelőtték. Egy ember katona (az al&#8209;szakaszvezető) ragadta magához a parancsnokságot, és kezdett parancsokat osztogatni. Karn átlátta, hogy amit ez az ember mond, mindnyájuk vesztét és a küldetés sikertelenségét okozná, de az önjelölt tiszt nem hallgatott a „szép szóra”, ezért eszméletlenre verte, és így vette át az akció irányítását. Annak ellenére, hogy sikerrel járt az akció, az osztag nagyobb része túlélte, és a leütött tisztet a saját hátán vitte biztonságba, jutalom helyett zárkát kapott. A tisztet végül Wev0 próbálta ellátni, de nem tudott segíteni rajta, így otthagyta. Később kiderült, hogy al&#8209;szakaszvezető még nagyon is élt és egy másik portyázó csapat meg is mentette, csak Wev0 akart nagyot ugrani a hierarchiában.
+
+Karn a börtönben megfogadta: "hogy még egyszer ezeknek a barmoknak a parancsait kövessem, na
+azt már nem”). Emellett hazatérni sem akart - mondjuk ekkor még nem tudta, hogy a hadbíróság sem tervez ilyesmivel vele kapcsolatban 🙂
+
+Külső, szokások:
+Magas, nagydarab udvari ork - nem testépítő alkatú, inkább munkás parasztember, akivel senki nem szívesen húzna ujjat. Világos bőrű arcát borotválja, amitől még inkább szembeötlők a szájából egy&#8209;egy centire kilógó szemfogai, sárga szeme, amit ha valaki sokáig néz, észreveszi, hogy intelligensen méregeti a környezetét. Hosszú, erős szálú haja fekete (festi, hiúságból vagy hogy még markánsabb
+legyen a kinézete?), felöltője alatt bőrpáncélt visel, egykezes csatabárd lóg az oldalán, hátán pedig pajzs, melynek közepét egykor címer díszítette, de azt már lecsiszolták róla. Nem lovagol.
+
+Keresi a helyét a világban, nem akar urat maga felett, de annak a nyomai, hogy egész életében szolgálatra nevelték, nem múltak el nyomtalanul. Ha barátok közt van, meglepően intelligensen és választékosan beszél, jó meglátásai vannak a világról, de tudja, hogy mikor kell az „egyszerű ork” figuráját hozni. Ezt a figurát tökéletesen játssza, de egyre jobban utálja - és forrófejűsége miatt lehet, hogy pont egy kritikus helyzetben szakad el a cérna.
+
+Eddigi élete során eleget ölt már ahhoz, hogy ne akarjon többet, ellenfeleit, ha tudja, hogy csak szolgálatuk teljesítése miatt törnek ellene, inkább harcképtelenné tenni igyekszik, mint megölni. Ha viszont úgy ítéli meg, hogy veszniük kell, akkor csak választott istenük irgalmazhat nekik - bűnözőkkel és gyilkosokkal szemben Karn tartja önmagát legalább annyira jó bíróságnak, mint amit a helyi kiskirály jelölt ki. A becsületet fontosnak tartja, de a megfelelő taktikát fontosabbnak - elvégre a győztesnek van igaza.
+
 </details>
 
 ## NJK
