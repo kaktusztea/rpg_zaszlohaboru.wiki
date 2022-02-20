@@ -38,7 +38,7 @@ Karnt méltónak tartják a gyógyításra, a két segítő elsuhan Karnnal egy 
 "Nagyon megsérültél" - mondja neki az állat. - "Engedd, hogy meggyógyítsalak."
 
 A gyógyítás alatt Peregrinus és Dyzyg lovag lakomát csap, Dyzyg a hely furcsa mágikus sugárázásától, vagy talán a borban volt valami(?) mellkasában furcsa sajgást érez, szeméből pedig könnyek buknak elő (valójában a rendház mágikus aurája okozza).
-Hirtelen átérzi a sok megölt ember emlékének nyomasztó súját. Peregrinus meggyóntatja. Dyzyg elmeséli eddigi életét, benne apjával és a sok halállal, amit látott.
+Hirtelen átérzi a sok megölt ember emlékének nyomasztó súlyát. Peregrinus meggyóntatja. Dyzyg elmeséli eddigi életét, benne apjával és a sok halállal, amit látott.
 
 Auria közben elejtett egy kőszáli kecskét. Bejön apjával együtt a rendházba. Nagyon büszke magára, de még mindketten erősen megviseltek Shir halála miatt. A Saniferum mágikus aurája csillapítja fájdalmukat, könnyebben feldolgozzák a veszteséget.
 
