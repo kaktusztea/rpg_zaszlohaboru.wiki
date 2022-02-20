@@ -51,7 +51,7 @@ A kaland kezdetén Wev Dyzyg, Attila rablólovagja az alábbi 3 klánt ismeri fe
 
 ##  Alapszituáció
 XIV. Zászlóháború, 3695, Vinali csata előtt.
-Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevetésen szóváltásba keveredett az inkompetens szakaszvezetővel, akit ájultra vert. A félholt felettest az al-szakaszvezető, Wev0 halottnak nyilvánította, aminek előmeneteli okai voltak, ugyanis Wev0 volt a vezetői poszt várományosa. A szakaszvezető viszont túlélte, ez kiderült és Wev0-t letartóztatták, majd az addira már őrizetben levő udvari orkkal együtt az északi erők táborában levő ideiglenes föld-börtönbe zárták. Wev0-t előzetesen kihallgatta a parancsnok, Karnt annyira nem veszik emberszámba, így őt csak simán bedobták a dutyi gödrébe.
+Karn, az udvari ork egy erv-dwoon vegyes felderítőegység tagjaként egy bevetésen szóváltásba keveredett az inkompetens szakaszvezetővel, akit ájultra vert. A félholt felettest az al-szakaszvezető, Wev0 halottnak nyilvánította, aminek előmeneteli okai voltak, ugyanis Wev0 volt a vezetői poszt várományosa. A szakaszvezető viszont túlélte, ez kiderült és Wev0-t letartóztatták, majd az addigra már őrizetben levő udvari orkkal együtt az északi erők táborában levő ideiglenes föld-börtönbe zárták. Wev0-t előzetesen kihallgatta a parancsnok, Karnt annyira nem veszik emberszámba, így őt csak simán bedobták a dutyi gödrébe.
 
 Éjfélkor tervezték kivégezni őket, de gyors szövetségkötést követően szökés szervezésébe kezdtek. Felbosszantották az egyik katonát, aki részegen üvöltve ütlegelni kezdte zárkájuk ajtaját, véletlenül megrongálva annak lakatját...
 
