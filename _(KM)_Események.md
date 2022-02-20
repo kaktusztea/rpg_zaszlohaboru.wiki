@@ -15,5 +15,9 @@ Kiegészítő jegyzetek az egyes kalandok eseményleírásához.
 
 ## [(04) A rendház](./(04)-A-rendház)
 **[[#1]](./(04)-A-rendház#01)** Kash'or kérdezősködik az üldözőkről. Igazából kavarja a szart: rájön, hogy jól jönne neki a fejpénzből egy kis konc. Ehhez esetleg meggyengítheti, vagy megölheti a jelenlevőket.
+
 **[[#2]](./(04)-A-rendház#02)** Éjszaka Kash'or farkasokat idéz a tábor köré - tervét szolgálandóan. 
+
 **[[#3]](./(04)-A-rendház#03)** A társak összegyűlnek, a rendház - látszólagos - vezetőjét kérdik, hogy hálálhatnák meg. Azt a választ kapják, hogy van egy megszállott lovag a környéken, aki egy látó smaragdot keres. Amloisban járt legutóbb, ahol valaki azt mondta neki, hogy a Saniferum őrzi ezt a mágikus tárgyat. **Ez amúgy tényleg így van.**
+
+
