@@ -11,7 +11,7 @@ Hasss'Nissh táplálék híján felfalta kihordója holttestét és szívta mag�
 
 Hasss'Nish időről időre különös, bosszantásokat és áldozatokat eszel ki, amivel épp bántani, vagy kedveskedni akar nemzőjének. Ennek szánalmas eszköze pl. a Mantikor klán, akik isteni lényként imádják őt és grotesz rituálékkal alakítják át testüket neki tetszőleg. Közben ezek általában Hasss' Nish' "múló", pár száz éves hóbortjai.
 
-Lakhelye: #TODO
+Lakhelye: 🔶TODO
 
 ## Pekkkt'
 Nemes aquir, Hasss'Nissh nemzője és anyjának "anyja".
