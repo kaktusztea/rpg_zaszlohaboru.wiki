@@ -18,7 +18,7 @@ A "Begyűjtők" zsoldoscsapat szedelőzködik, a harc másnapján feltankolnak a
 ⚠️ Két játékos személyesíti meg Kash'ort és a Halászt ebben a jelenetben.
 
 Kash'or úgy érzi leeshet neki egy komolyabb összeg, ha csatlakozik a Halászhoz és csapatához, a Begyűjtőkhöz. Bugyborékolva kiemelkedik a vízből az udvarház (farm) partján, ahol épp a Halász nézelődik, míg a többiek készülődnek a hajsza folytatására.
-Kash'or elkezd alkudozni, információt kínál a szökevény orkról és társairól. A Halász végtelenül udvarias módon szivatja és próbál minél többet kihúzni belőle. Kash'or 50 aranyat nyög be (a teljes vérdíj 500). Befut Dühös, akit a Halász "kollégájaként" mutat be. Kash'or jelentősen csökkenti az igényelt összeget :)
+Kash'or elkezd alkudozni, információt kínál a szökevény orkról és társairól. A Halász végtelenül udvarias módon szivatja és próbál minél többet kihúzni belőle. Kash'or 50 aranyat nyög be (a teljes vérdíj 500). Befut Dühös, akit a Halász "kollégájaként" mutat be. Kash'or jelentősen csökkenti az igényelt összeget 🙂
 
 Megállapodnak, hogy a folyópart mellett, de az erdőben befele, a nem susnyás részen mennek tovább. Így a lovakat nem kell hátrahagyni. 
 
