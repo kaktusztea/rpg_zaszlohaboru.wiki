@@ -30,6 +30,7 @@ Másnap haladnak tovább, késő délután hegyi zergék rohangálnak a felettü
 
 Cygnia előremegy, jó fél órát elmarad, mire kijön és jelzi, hogy mindenki bemehet, de a fegyverek kinn maradnak. Horhe és Auria nem megy be, Auria engedélyt kap egy kecske elejtésére.
 
+## A farkasálom
 Karnt társai beviszik a rendházba, majd bonyolult folyósók sora következik, teljesen elveszítik tájékozódóképességüket. Végül egy fogadóterembe érnek, ahol 3 alak várja őket - mind csuklyában. Vezetőjük leveszi a csuklyát, egy 40-50 körüli valaha gyönyörű nő az. Lépés nélkül körülsuhanja Karnt, megvizsgálja, majd Dyzyg lovagot is jól megnézi.
 "Te sok embert megöltél már" - mondja a lovagnak.
 
@@ -43,6 +44,7 @@ Auria közben elejtett egy kőszáli kecskét. Bejön apjával együtt a rendhá
 
 Karn egy ősöreg fa odvában/bölcsőjében ébred, sebei eltűntek, a fájdalom emléke még megvan. 5 ÉP-je van, óránként 1 tér vissza.
 
+## Hála
 A társak összegyűlnek, a rendház vezetőjét kérdik, hogy hálálhatnák meg. Azt a választ kapják, hogy van egy megszállott lovag a környéken, aki egy látó smaragdot keres. Amloisban járt legutóbb, ahol valaki azt mondta neki, hogy a Saniferum őrzi ezt a mágikus tárgyat.
 <a name="03">**(⭕3)**</a>
 
