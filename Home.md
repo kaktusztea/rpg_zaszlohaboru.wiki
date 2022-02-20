@@ -41,8 +41,8 @@ A kaland kezdetén Wev Dyzyg, Attila rablólovagja az alábbi 3 klánt ismeri fe
 * Csendes-út klán (valami szerzetesfélék állítólag)
 
 ## Karakterek
-* Wev Dyzyg, a dwoon rablólovag
-* Karn, a szökött rabszolga udvari ork
+* Wev Dyzyg, a dwoon rablólovag ([karakterlap odt](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/JK/Attila_Dyzyg_rablolovag_v7.0_5szint.ods))
+* Karn, a szökött rabszolga udvari ork ([karakterlap odt](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/JK/David.udvariork_v7.0_5szint_v2.ods))
 
 ## NJK
 * Aves Peregrinus: Marci karaktere volt, de 2014.07.06-án átváltozott NJK állapotba, miután Marci megjelenése erősen random volt... Iszákos Arel pap, aki nem méltó Arel kegyére, így elvesztette szakrális hatalmát, ettől teljesen összeomlott, lelki ronccsá vált. Fájdalmát itallal próbálja elnyomni, amit nem is bír túl jól.
