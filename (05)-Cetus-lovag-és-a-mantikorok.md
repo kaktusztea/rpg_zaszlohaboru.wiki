@@ -45,6 +45,7 @@ Cetus bemutatkozik, Apur és Vela pedig kivont karddal, arcukat kendővel fedve,
 A lovag elmondja, hogy a 10. lobogót keresi, de senki nem érti meg (dühében kardjával a zsarátnokok közé vág).
 "Áhá, szóval itt vannak az embereitek is! Nem adjuk meg magunkat!" - mondja.
 
+## Mantikor rajtaütés
 Zavar támad a parti soraiban, aztán hátranéznek: 6 db ismeretlen harcos áll a sziklákon, egy közülük nyílpuskával. Karn hirtelen belevágja a kését Apur fejébe, aki meg sem rezdül - valami nagyon nem stimmel vele. Tanácstalankodás van, közben a támadók elindulnak lefelé. Dyzyg lovag felismeri a signumot rajtuk: Mantikor harcosok.
 
 A nyílpuskás belelő Velaba, furcsa mód nem sok kárt okoz. Cetus lovag és kísérői behátrálnak a sziklafalhoz, Cygnia Dyzyg lovag mögé bújik, Karn beáll mellé. Látszik, hogy Cetusék nem kezdeményeznek, így a Mantikor harcosokkal foglalkozik a parti. 
