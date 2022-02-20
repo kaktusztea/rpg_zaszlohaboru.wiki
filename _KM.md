@@ -1,4 +1,4 @@
-# A Zászlóháború győztes vesztesei - KM háttéranyagok
+# KM háttéranyagok
 
 * [Háttér: az aquirok](./_(KM)-H%C3%A1tt%C3%A9r:-az-Aquirok)
 * [Események (KM háttérinfók)](./_(KM)_Események)
