@@ -1,5 +1,5 @@
 ## A táborban
-A Dwoon-erv táborban tombol az altábornok (Lord Gustav, a fővárosból, Davalonból).
+Reggel van, a Dwoon-erv táborban tombol az altábornok (Lord Gustav, a fővárosból, Davalonból), eddig nem merték felébreszteni a szökés hírével.
 Aves Peregrinus pár udvarias rúgásra ébred, az altábornok őt is az üldöző csapathoz osztja be:
 Karn után a híres Halászt és csapatát, a "Begyüjtők" nevű zsoldos kompániát küldik, akik fő profilja a dezertőrök hajtása és minden áron való befogása. A csapat papja minősíthetetlen állapotban van, ezért osztották be hozzájuk Avest is.
 
