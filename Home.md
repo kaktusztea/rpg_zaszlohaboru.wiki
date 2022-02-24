@@ -28,7 +28,7 @@ Az erigowi és dwyll határszakasztól nem messze vagyunk, a Zászlóháború v�
 
 → [Összes térkép Ynevről](https://github.com/kaktusztea/rpg_zaszlohaboru/tree/master/Terkepek)
 
-A Daibol hegység nyugati fertája független klánok rejteke - általában a korábbi zászlóháborúk során dezertált katonák, nemesek különös összeverődéséből jöttek létre. Átmenetet képeznek a vadorzók és a rablólovagok között. 
+A Daibol hegység nyugati fertálya független klánok rejteke - általában a korábbi zászlóháborúk során dezertált katonák, nemesek különös összeverődéséből jöttek létre. Átmenetet képeznek a vadorzók és a rablólovagok között. 
 Klánokba tömörültek, még kisebb, rejtett várakat is felhúztak maguknak. Aztán persze egymást kezdték ölni - különben mivel ütnék el az időt. A csatározás az idők során kölcsönös, megbízható és kiszámítható gyűlöletbe váltott a különféle sérelmek hatására. Nagyobb vérfürdő ritka - márcsak az emberhiány miatt is -, az arra kóborgó dezertőröket inkább magukhoz édesgetik, mint bántanák.
 
 ### Amlois városa
