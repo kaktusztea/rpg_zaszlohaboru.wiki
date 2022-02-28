@@ -17,7 +17,7 @@ Dyzyg-et megvédi páncélja, 2 db 1 ÉP nagyságú sebet kap csak be összesen,
 
 ## Nem értem, mi baja a nőknek...
 Karn sebei az előző harcból még mindig véreznek (további -1; -1 ÉP levonás), pedzegetik, hogy vissza kéne menni a Saniferumba gyógyulni. Cygnia menne ápolni Karnt, viccesen korholja, hogy ha nem nyugszik és folyton mozog, akkor így sosem fognak behegedni sebei. Karn nem érti és ingerülten lekever neki egyet - ahogy az ork nőknek is szoktak.
-Cygnia elterül, aztán nagy nehezen összeszedi magát, bőgve elmegy a nyílpuskáért, majd visszajön komor arccal és törökülésben leül Karn-nal szemben.
+Cygnia elterül, aztán nagy nehezen összeszedi magát, bőgve elmegy a nyílpuskáért, majd visszajön komor arccal és törökülésben leül Karnnal szemben.
 
 \- Cygnia: "Nnna. Akkor először is nem megyünk vissza a Saniferumba (**szipp-szipp**, törölgeti könnyes-piszkos arcát). Másodszor... ha még egyszer kezet emelsz rám, megöllek."
 
