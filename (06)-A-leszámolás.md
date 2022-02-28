@@ -11,7 +11,7 @@ Cygnia kioldalaz jobbra és sikerül mellkason lőnie Cetust. <a name="02">**(�
 Kemény harc indul Dyzyg+Karn és Apur+Vela között. Apur és Vela is Dyzyget támadja.
 Dyzyg beáll védekező harcba és manőverekkel próbálkozik. Végül sikerül lefegyverezni Velát, Karn pedig széthasítja a fejét csatabárdjával. Közben a talpuk alatt a mantikor harcosokból előrajzott bogarak ropognak.
 
-Dyzyg-et megvédi páncélja, 2 db 1 ÉP nagyságú sebet kap csak be összesen, a pajzsát rojtosra ütötte ellenfele (jelentős VÉ csökk hatása). Végül Karn csapja ki Apur kezéből a kardot, Dyzyg lovag pedig fejtől derékig (fentről lefele) széthasítja. Fekete gyennyes lé fröcsköl szét a holttestből. A két győztes a zsákban levő valamit is gyorsan agyonveri - anélkül, hogy kinyitnák a zsákot. Borzalmas hangok szűrődnek ki belőle.
+Dyzyg-et megvédi páncélja, 2 db 1 ÉP nagyságú sebet kap csak be összesen, a pajzsát rojtosra ütötte ellenfele (jelentős VÉ csökk hatása). Végül Karn csapja ki Apur kezéből a kardot, Dyzyg lovag pedig fejtől derékig (fentről lefele) széthasítja. Fekete gyennyes lé fröcsköl szét a holttestből. A két győztes a zsákban levő őrjöngő valamit is gyorsan agyonveri - anélkül, hogy kinyitnák a batyut. Borzalmas hangok szűrődnek ki belőle miközben kiszenved - bármi is volt benne.
 
 <a name="03">**(⭕3)**</a> Dyzyg menne Cetus lovagot átkutatni, az felpattan, egy valószínűtlen ugrással elrúgja magát a földtől és elrohan. Karn tőrt vág utána, de elvéti. Cygnia és Karn megvitatja, hogy szerintük ezek valójában élőholtak, de hogy milyenek, azt nem tudni. Viszont a legjobb lesz elégetni őket..
 
