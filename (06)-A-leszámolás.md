@@ -5,7 +5,7 @@ Vége a harcnak a Mantikor katonák ellen, Cetus lovag erősen liheg, két ember
 Megy a szájkarate a parti és Cetus közt, hogy mégis mi volt ez. Cetus lovag cuccol és menne, a nagy vászonzsák néha valamilyen embertelen visítással/morgással megrázkódik. Dyzyg lovagi párviadalra hívja az öreget, de Cetusnak nem nagyon akaródzik harcolnia.
 Karnnak feltűnik, hogy bogarak másznak elő a mantikor halottakból, Kyr eredetű rúnákat talál a holtakon tetoválás formában, furcsa bogár szimbólumokkal vegyesen.
 
-Dyzygék rámozdulnak Cetusra és két kísérőjére, Karn belevág egy tőrt az egyik kísérőbe, de hiába áll bele tövig, úgy tűnik nem sok kellemetlenséget okoz.
+Dyzygék rámozdulnak Cetusra és két kísérőjére, Karn belevág egy tőrt az egyikükbe, de hiába áll bele tövig a penge, úgy tűnik nem sok kellemetlenséget okoz.
 Cygnia kioldalaz jobbra és sikerül mellkason lőnie Cetust. <a name="02">**(⭕2)**</a>
 
 Kemény harc indul Dyzyg+Karn és Apur+Vela között. Apur és Vela is Dyzyget támadja.
