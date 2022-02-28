@@ -5,15 +5,18 @@ KM háttéranyagok a kalandhoz.
 * [NJK](./_NJK)
 
 🔶TODO: MOVE THIS NJK STUFF
-  * ["Begyűjtők" rabszolgavadász csapat](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Begyujto_dezertorvadaszok.odt)
-  * [Cygnia, a boszorkány](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Cygnia.gazda.lanya.boszi.md)
-  * [Farkasok](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Farkasok.odt)
+
+* ["Begyűjtők" rabszolgavadász csapat](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/
+* Begyujto_dezertorvadaszok.odt)
+* [Cygnia, a boszorkány](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Cygnia.gazda.lanya.boszi.md)
+* [Farkasok](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Farkasok.odt)
 
 /MOVE
 
 ---
 
 ## 7. alkalom terv
+
 * Dyzyg lovag páncéljának MGT-jét növelni! (sérülések hatása)
 * Dyzyg lovag  pajzsa nagyon rossz állapotban (csökkentett VÉ, MGT+ ?)      → karakteralkotóban is kezelni külön az egyes elemek sérülését. Külön fül a páncélnak!
 * 5000-es városka térkép keresése (Amlois város számára)
@@ -34,6 +37,7 @@ KM háttéranyagok a kalandhoz.
 ---
 
 ## Klánok
+
 * Mantikor: Toroni gyökerű klán (szökött toroni katonák, tisztek alapították), de egy aquir szolga ([Hasss' Nissh](./_(KM)-H%C3%A1tt%C3%A9r:-az-Aquirok#hasss-nissh)) befolyása alá kerültek. Őt imádják torz formában.
   * (NJK) Ser Kollari: valójában a Mantikor házfő kedvenc fattya, aki a Mantikor erődben lakik. Félkegyelmű, de apja szereti.
 Kash'or ajánlotta a partinak, mint lehetséges megbízást, hogy el kell őt rabolni (csak trükkösen előadva, mintha a Vérköpő klán elrabolt másodszülötte lenne). A megbízást a parti végül nem vállalta el.
@@ -41,10 +45,10 @@ Kash'or ajánlotta a partinak, mint lehetséges megbízást, hogy el kell őt ra
   * Rendfőnök: Lacerta  (Gyík csillagképből jön a név)
 * Vérköpő klán: a Daibol hegység közepén rejtőző klán. (🔶TODO: NJK file)
 
-
 ## Vegyes ötletek
+
 • Kyr különítmény??
-• Hasss'Nish rúnái egy barlang falán? 
+• Hasss'Nish rúnái egy barlang falán?
 
 • talának egy kódexet régi elbeszéléssel, amiben archaikus stílusban egy nagy hatalmú lénnyel csatáznak. Elég beszaratós.
 
@@ -54,8 +58,8 @@ Kash'or ajánlotta a partinak, mint lehetséges megbízást, hogy el kell őt ra
 ---
 
 ## Nevek talonban
-* Vulpec  (Vulpecula: Róka csillagkép)
 
+* Vulpec  (Vulpecula: Róka csillagkép)
 
 ---
 
