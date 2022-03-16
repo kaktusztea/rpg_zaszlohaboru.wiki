@@ -15,6 +15,12 @@ KM háttéranyagok a kalandhoz.
 
 ---
 
+## Általános TODO
+Összekötni a kaland elejét a társasunkkal.
+* Démonimádó udvari orkokat hoztak be, sorban kivégezték őket. Röhögnek az őrök Karn-on: "te sem jársz jobban".
+
+---
+
 ## 7. alkalom terv
 
 * Dyzyg lovag páncéljának MGT-jét növelni! (sérülések hatása)
@@ -47,13 +53,16 @@ Kash'or ajánlotta a partinak, mint lehetséges megbízást, hogy el kell őt ra
 
 ## Vegyes ötletek
 
-• Kyr különítmény??
-• Hasss'Nish rúnái egy barlang falán?
+* Kyr különítmény??
+* Hasss'Nish rúnái egy barlang falán?
 
-• talának egy kódexet régi elbeszéléssel, amiben archaikus stílusban egy nagy hatalmú lénnyel csatáznak. Elég beszaratós.
+* talának egy kódexet régi elbeszéléssel, amiben archaikus stílusban egy nagy hatalmú lénnyel csatáznak. Elég beszaratós.
 
-• nagyobb területet (pl. tó, mocsár, zuhatag) megszállt (női princípiumú) természetszellem felfigyel rájuk
+* nagyobb területet (pl. tó, mocsár, zuhatag) megszállt (női princípiumú) természetszellem felfigyel rájuk
     • csak ott terjed ki a befolyása, csak ott tud segíteni / ártani
+
+* Amlois alatti csatornarendszerben őrült tudós
+  * teremtmény / robot?
 
 ---
 
