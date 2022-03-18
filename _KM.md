@@ -6,8 +6,7 @@ KM háttéranyagok a kalandhoz.
 
 🔶TODO: MOVE THIS NJK STUFF
 
-* ["Begyűjtők" rabszolgavadász csapat](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/
-* Begyujto_dezertorvadaszok.odt)
+* ["Begyűjtők" rabszolgavadász csapat](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Begyujto_dezertorvadaszok.odt)
 * [Cygnia, a boszorkány](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Cygnia.gazda.lanya.boszi.md)
 * [Farkasok](https://github.com/kaktusztea/rpg_zaszlohaboru/blob/master/NJK/Farkasok.odt)
 
@@ -63,6 +62,16 @@ Kash'or ajánlotta a partinak, mint lehetséges megbízást, hogy el kell őt ra
 
 * Amlois alatti csatornarendszerben őrült tudós
   * teremtmény / robot?
+
+* Nagyon öreg orvosnő: hisztériával diagnosztizál
+* Nagyon ősi robotlény
+
+---
+
+## Ihlet
+
+* Witcher helyszínek
+
 
 ---
 
