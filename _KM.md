@@ -15,6 +15,7 @@ KM háttéranyagok a kalandhoz.
 ---
 
 ## Általános TODO
+
 Összekötni a kaland elejét a társasunkkal.
 * Démonimádó udvari orkokat hoztak be, sorban kivégezték őket. Röhögnek az őrök Karn-on: "te sem jársz jobban".
 
@@ -29,6 +30,7 @@ KM háttéranyagok a kalandhoz.
 ### Cselekmény terv
 
 * A Mantikor harcosok egyes hulláiból bogarak másznak ki (Hasss'Nish rituáléjával fogadták magukba ezeket az állatokat, ami csak egy fricska Hasss'Nish részéről Pekkkt' felé - utalva születésére).
+* Cetus lovag levadászása
 
 * Látnak menekülni egy mantikor katonát, ha követik, barlangrendszerhez jutnak.
 * Követésnél: falakon felfut könnyen (a ritusok adománya)
@@ -58,13 +60,14 @@ Kash'or ajánlotta a partinak, mint lehetséges megbízást, hogy el kell őt ra
 * talának egy kódexet régi elbeszéléssel, amiben archaikus stílusban egy nagy hatalmú lénnyel csatáznak. Elég beszaratós.
 
 * nagyobb területet (pl. tó, mocsár, zuhatag) megszállt (női princípiumú) természetszellem felfigyel rájuk
-    • csak ott terjed ki a befolyása, csak ott tud segíteni / ártani
+  * csak ott terjed ki a befolyása, csak ott tud segíteni / ártani
 
 * Amlois alatti csatornarendszerben őrült tudós
   * teremtmény / robot?
 
 * Nagyon öreg orvosnő: hisztériával diagnosztizál
 * Nagyon ősi robotlény
+* Ősi templom Amloisban
 
 ---
 
@@ -72,20 +75,8 @@ Kash'or ajánlotta a partinak, mint lehetséges megbízást, hogy el kell őt ra
 
 * Witcher helyszínek
 
-
 ---
 
 ## Nevek talonban
 
 * Vulpec  (Vulpecula: Róka csillagkép)
-
----
-
-* Mermaid chart syntax: https://mermaid-js.github.io/mermaid/#/
-* Mermaid chart simple example: https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/
-
-```mermaid
-flowchart TD
-A[Cygnia] -- nyílpuska --> B[Karn]
-
-```
