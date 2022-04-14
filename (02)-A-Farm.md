@@ -41,7 +41,7 @@ A két rabszolgavadász nagyban vív egymással, mikor Karn oldalról ráront az
 Aves és Dühös a villám lökéshullámától felborul, megvakul és megsüketül egy időre.
 Feltápászkodnak, megy a kalimpálás egymás felé félvakon, süketen.
 
-Az emeletről Auria rálő Dühösre, de mellémegy - a kapu félfájába áll a lövedék. Karn összeszedi Aquailót, az elbájolt zsoldost és a Horhét, a gazdát (aki immel-ámmal jön csak), hogy menjenek a kapuhoz harcolni. Cygnia utasítja Aquailót, hogy "védje meg a kapunál harcoló társaitól". A zsoldos iszonyúan vívódik <a name="02">**(⭕2)**</a>, de megy. Megérkezik a csapat a kapuhoz.
+Az emeletről Auria rálő Dühösre, de mellémegy - a kapu félfájába áll a lövedék. Karn összeszedi Aquailót, az elbájolt zsoldost és Horhét, a gazdát (aki immel-ámmal jön csak), hogy menjenek a kapuhoz harcolni. Cygnia utasítja Aquailót, hogy "védje meg a kapunál harcoló társaitól". A zsoldos iszonyúan vívódik <a name="02">**(⭕2)**</a>, de megy. Megérkezik a csapat a kapuhoz.
 
 Dühös feléjük fordul, a sérült Karnnal egyenlőtlen csata veszi kezdetét.
 Aves a Halásszal vitatkozik kiváló stílusban kicsit hátrébb, már majdnem összecsapnak, mikor Karn a másik csatából menekülőre fogja (kibontakozás) és a farm kerítésen belül a folyó felé rohan. A Halász ismét villámot lő, de csak a kerítést találja el és Karn be tud ugrani a folyóba. Ez a villám már jóval gyengébb volt <a name="03">**(⭕3)**</a>, így Aves sem süketül meg újra és - kihasználva az alkalmat - ő is beugrik a folyóba. A gazda visszafut lányaihoz, a farm hátsó részénél, a vízesés mellett beülnek egy odakészített vész-csónakba. Karn a víz alatt úszik hosszan folyásirányban.
